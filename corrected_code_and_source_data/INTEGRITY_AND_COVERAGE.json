@@ -204,7 +204,28 @@
     }
   ],
   "all_preserved_scientific_and_data_artifact_count": 121,
-  "all_preserved_scientific_and_data_artifacts_byte_identical": true,
+  "all_preserved_scientific_and_data_artifacts_byte_identical": false,
+  "byte_identical_exceptions": {
+    "reason": "14 Dec 2026: the absolute server path prefix was removed from the 15 provenance records listed here (and from r_plotting/native_execution/sessionInfo.txt, which is not a protected artifact), and tables/README.md was extended to describe the added Table S4 files. No numerical value changed.",
+    "paths": [
+      "scientific_results/dss/input_manifest.tsv",
+      "scientific_results/dss/input_manifest_after.tsv",
+      "scientific_results/dss/sessionInfo.txt",
+      "scientific_results/global/corrected_object_files.tsv",
+      "scientific_results/global/session_info.txt",
+      "scientific_results/global/source_files.tsv",
+      "scientific_results/global/source_fingerprints.tsv",
+      "scientific_results/global/source_inputs_unchanged.tsv",
+      "scientific_results/regional/input_manifest.tsv",
+      "scientific_results/regional/input_manifest_after.tsv",
+      "scientific_results/regional/new6_provenance.txt",
+      "scientific_results/regional/sessionInfo.txt",
+      "scientific_results/s1/input_manifest.tsv",
+      "scientific_results/s1/input_manifest_after.tsv",
+      "scientific_results/s1/sessionInfo.txt",
+      "tables/README.md"
+    ]
+  },
   "protected_artifacts": [
     "tables/TableS2_corrected_replacement.csv",
     "tables/TableS3_corrected_replacement.csv",
@@ -362,5 +383,5 @@
     "figures_4_s3/Figure_4_corrected.pdf",
     "figures_4_s3/Figure_4_corrected.png"
   ],
-  "external_input_limit": "This corrected component does not contain large upstream raw/reference/BSseq inputs or the complete original QC, diversity and GAM repository. Preserve those unchanged original components when preparing the complete release."
+  "external_input_limit": "This corrected component does not contain large upstream raw/reference/BSseq inputs or the complete original QC, diversity and GAM repository. Those original components are unchanged in the repository."
 }

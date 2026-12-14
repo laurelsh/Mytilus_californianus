@@ -1,0 +1,15 @@
+Rerun of scientific_scripts/dss/finalize_dss_trend_precision.py, 14 Dec 2026
+
+The original run of this script did not record its Python or package versions. It was rerun on
+14 Dec 2026 with the command given in the README, reading the bundled native union:
+
+python scientific_scripts/dss/finalize_dss_trend_precision.py --native-reports figures_4_s3/data \
+  --source-script scientific_scripts/dss/peerj_dss_rebuild.R --output NEW_TREND_OUTPUT
+
+Environment: Python 3.9.20, numpy 1.26.4, pandas 2.2.3 (macOS, arm64).
+
+Result: the pinned input checksums and all checks in the script passed, and every summary field
+of DSS_trend_precision_finalization.json was identical. Seven of the eight output tables were
+byte-identical to the archived files in this folder. In the eighth,
+DML_age_trajectory_means_final_raw_and_z.tsv, 4 of its 45 values differ by at most 5.6e-17
+(rounding in the last bit of a floating-point mean); all counts and labels are identical.

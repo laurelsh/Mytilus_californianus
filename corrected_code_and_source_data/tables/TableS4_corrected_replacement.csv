@@ -1,0 +1,8 @@
+specimen_id,wgs_sample,table_cell,previous_value_first_scaffold_row,corrected_mean_depth_total_row,mosdepth_summary,mosdepth_summary_SHA256
+MC09,mc9a,J11,5.53,4.92,TableS4_mosdepth_summaries/mc9a.mosdepth.summary.txt,2e63c58481ada207527fc3bdf9c27be594f9b79883fc7dfcf31d8cc1f91370a8
+MC11,mc11a,J12,10.98,9.95,TableS4_mosdepth_summaries/mc11a.mosdepth.summary.txt,687cddc50816bb8f270f16ac3ebb7bd5cace33a82a98c8be16ac6ea1deef31df
+MC14,mc14a,J13,8.31,7.59,TableS4_mosdepth_summaries/mc14a.mosdepth.summary.txt,d32090563b99802acccdf18c1843469babc2b246e9a76a4b807eb6ebe691e98d
+MC15,mc15a,J14,8.16,7.40,TableS4_mosdepth_summaries/mc15a.mosdepth.summary.txt,91e2b87ba03d37ae5d209be88219837994ab5428112330388f0341a3db1491e6
+MC18,mc18a,J15,18.85,17.27,TableS4_mosdepth_summaries/mc18a.mosdepth.summary.txt,b2bc8a5417d1726dedcf3bbe1385e1c0e10d6e2e30254e9b1d27267143b4473c
+MC19,mc19a,J16,13.28,12.12,TableS4_mosdepth_summaries/mc19a.mosdepth.summary.txt,37adb77f8ca49f1b6acab95a5daeca1018488989730478f3853d0c779b55ba95
+MC24,mc24a,J17,12.03,10.95,TableS4_mosdepth_summaries/mc24a.mosdepth.summary.txt,7eb452d124449a88e9c01d1ba10258817a70dfcdbb3e52c55f4122cc97ba7e9c

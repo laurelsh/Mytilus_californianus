@@ -16,7 +16,7 @@ While checking the proof of the article, we found errors in parts of the analysi
 affected analyses. The corrected code, results and figure source data are in
 [`corrected_code_and_source_data/`](corrected_code_and_source_data/). Its README explains how to
 reproduce the figures and which external inputs the upstream scripts need. The published Figures 1,
-2, 4, S1 and S3 and Tables S2, S3 and S5 come from that folder.
+2, 4, S1 and S3 and Tables S2–S5 come from that folder.
 
 The notebooks and logs listed under "File overview" are unchanged. They remain the code for the
 analyses that were not affected (Table S1, Figure 3, Figure S2) and the record of the original
@@ -29,7 +29,8 @@ Errors corrected:
    instead of 3,995,592 (14.5%). The corrected rebuild
    (`scientific_scripts/global_regional/peerj_rebuild_bsseq.R`) uses the 1-based position of the
    reference-strand C and excludes a CpG if its C or its paired G overlaps a C>T or G>A variant
-   site. This changes the global methylation values (Table S5), the regional methylation–expression
+   site. The variant sites themselves (log `02`, section F(3)) are unchanged. This changes the global
+   methylation values (Table S5), the regional methylation–expression
    statistics (Figure 2, Tables S2–S3), the profiles in Figures 1–2 and the DSS results (Figure 4,
    Figure S3).
 2. **Figure S1 (notebook `03`, cell 6).** The CDS-header parser (`location=(\d+)`) reads only one
@@ -39,10 +40,11 @@ Errors corrected:
 3. **Figure 1 expression groups (notebook `05`).** Gene-level expression now sums the transcript
    TPMs, as tximport does and as the Methods state. Notebook `05` used each gene's highest transcript TPM.
 4. **Table S4, WGS mean coverage (log `01`, line 72).** `NR==2` reads the first scaffold's row of
-   the mosdepth summary. The genome-wide mean is the `total` row.
+   the mosdepth summary. The genome-wide mean is the `total` row. The corrected values, the seven
+   mosdepth summaries and the corrected command are in `corrected_code_and_source_data/tables/`.
 5. **Smaller changes.** Figure 2C uses MC24, the specimen used to classify the genes (previously
-   MC09). The genomic-region enrichment tests compare differentially methylated loci with the
-   remaining retained CpGs.
+   MC09). The genomic-region enrichment tests compare highly methylated CpGs and differentially
+   methylated loci, each with the remaining retained CpGs.
 
 Also in the corrected folder:
 
