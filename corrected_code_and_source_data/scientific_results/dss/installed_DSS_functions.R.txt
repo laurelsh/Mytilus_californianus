@@ -1,0 +1,142 @@
+# Installed DSS function: DMLfit.multiFactor
+function (BSobj, design, formula, smoothing = FALSE, smoothing.span = 500) 
+{
+    if (ncol(BSobj) != nrow(design)) 
+        stop("Dimension of data and design don't match. ")
+    X <- model.matrix(formula, design)
+    if (nrow(X) <= ncol(X) + 1) 
+        stop("No enough degree of freedom to fit the linear model. Drop some terms in formula.")
+    N0 <- getBSseq(BSobj, "Cov")
+    Y0 <- getBSseq(BSobj, "M")
+    c0 = 0.1
+    if (smoothing) {
+        allchr <- as.character(seqnames(BSobj))
+        allpos <- start(BSobj)
+        N0.sm = N0
+        Y0.sm = Y0
+        for (i in 1:ncol(N0)) {
+            N0.sm[, i] <- round(smooth.chr(as.double(N0[, i]), 
+                smoothing.span, allchr, allpos, "avg"))
+            Y0.sm[, i] <- round(smooth.chr(as.double(Y0[, i]), 
+                smoothing.span, allchr, allpos, "avg"))
+        }
+        Z0 = asin(2 * (Y0.sm + c0)/(N0.sm + 2 * c0) - 1)
+    }
+    else {
+        Z0 = asin(2 * (Y0 + c0)/(N0 + 2 * c0) - 1)
+    }
+    fit <- DMLfit.multiFactor.engine(as.array(Y0), as.array(N0), 
+        X, as.array(Z0))
+    list(gr = getBSseq(BSobj, "gr"), design = design, formula = formula, 
+        X = X, fit = fit)
+}
+
+# Installed DSS function: DMLfit.multiFactor.engine
+function (Y0, N0, X0, Z0) 
+{
+    if ((!is.matrix(Y0) | !is.matrix(N0))) 
+        stop("Y and N need to be matrices.\n")
+    p = NCOL(X0)
+    n = NROW(X0)
+    C = nrow(Y0)
+    beta = matrix(NA, nrow = C, ncol = p)
+    var.beta = matrix(NA, nrow = C, ncol = p * p)
+    phi = numeric(C)
+    cat("Fitting DML model for CpG site: ")
+    for (i in 1:C) {
+        if (i%%1e+05 == 0) 
+            cat(i, ", ")
+        tmp = DMLfit.oneCG(Y0[i, ], N0[i, ], X0, Z0[i, ], n, 
+            p)
+        if (is.null(tmp)) 
+            next
+        beta[i, ] = tmp$beta0
+        var.beta[i, ] = tmp$var.beta0
+        phi[i] = tmp$phi
+    }
+    list(beta = beta, var.beta = var.beta, phi = phi)
+}
+
+# Installed DSS function: DMLfit.oneCG
+function (Y, N, X, Z, n, p) 
+{
+    c1 = 0.001
+    ix <- N > 0
+    if (mean(ix) < 1) {
+        X <- X[ix, , drop = FALSE]
+        Y <- Y[ix]
+        N <- N[ix]
+        if (nrow(X) < ncol(X) + 1) 
+            return(NULL)
+        if (any(abs(svd(X)$d) < 1e-08)) 
+            return(NULL)
+        Z <- Z[ix]
+    }
+    XTVinv = t(X * N)
+    beta0 = solve(XTVinv %*% X) %*% (XTVinv %*% Z)
+    phiHat = (sum((Z - X %*% beta0)^2 * N) - (n - p)) * n/(n - 
+        p)/sum(N - 1)
+    phiHat = min(max(c1, phiHat), 1 - c1)
+    XTVinv = t(X * (N/(1 + (N - 1) * phiHat)))
+    XTVinvX.inv = solve(XTVinv %*% X)
+    beta0 = solve(XTVinv %*% X) %*% (XTVinv %*% Z)
+    se.beta0 = sqrt(diag(XTVinvX.inv))
+    list(beta0 = beta0, se.beta0 = se.beta0, var.beta0 = as.vector(XTVinvX.inv), 
+        phi = phiHat)
+}
+
+# Installed DSS function: DMLtest.multiFactor
+function (DMLfit, coef = 2, term, Contrast) 
+{
+    flag = 0
+    if (!missing(coef)) 
+        flag = flag + 1
+    if (!missing(term)) 
+        flag = flag + 1
+    if (!missing(Contrast)) 
+        flag = flag + 1
+    if (flag == 0) 
+        stop("Must specify one of the following parameter for testing: coef, term, or Contrast.\n")
+    if (flag > 1) 
+        stop("You can only specify one of the following parameter for testing: coef, term, or Contrast.\n")
+    if (!missing(coef)) {
+        res = DMLtest.multiFactor.coef(DMLfit, coef)
+    }
+    else if (!missing(term)) {
+        Contrast = makeContrast(DMLfit, term)
+        res = DMLtest.multiFactor.Contrast(DMLfit, Contrast)
+    }
+    else if (!missing(Contrast)) {
+        if (nrow(Contrast) != ncol(DMLfit$X)) 
+            stop("Input Contrast matrix has wrong dimension: its number of rows must match the number of columns of the design matrix.\n")
+        res = DMLtest.multiFactor.Contrast(DMLfit, Contrast)
+    }
+    class(res) = c("DMLtest.multiFactor", class(res))
+    invisible(res)
+}
+
+# Installed DSS function: DMLtest.multiFactor.coef
+function (DMLfit, coef) 
+{
+    if (is.character(coef)) {
+        tmp = which(colnames(DMLfit$X) == coef)
+        if (length(tmp) == 0) 
+            stop(paste0("Can't find terms to be tested: ", coef, 
+                ". Make sure it matches a column name in design matrix."))
+        coef = tmp
+    }
+    p = ncol(DMLfit$X)
+    fit = DMLfit$fit
+    betas = fit$beta[, coef]
+    tmp = t(apply(fit$var.beta, 1, function(x) diag(matrix(x, 
+        ncol = p))))
+    ses = sqrt(tmp[, coef])
+    stat = betas/ses
+    pvals = 2 * pnorm(-abs(stat))
+    fdrs = p.adjust(pvals, method = "BH")
+    gr = DMLfit$gr
+    res = data.frame(chr = seqnames(gr), pos = start(gr), stat, 
+        pvals, fdrs)
+    invisible(res)
+}
+

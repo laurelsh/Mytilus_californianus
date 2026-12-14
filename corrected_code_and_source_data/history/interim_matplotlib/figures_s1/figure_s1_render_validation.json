@@ -1,0 +1,212 @@
+{
+  "runtime": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0",
+    "matplotlib": "3.10.8"
+  },
+  "scientific_note": "The sensitivity analysis reuses isoforms within genes; its transcript counts are not independent biological replicates.",
+  "plotting_note": "All points shown. No x-axis cutoff, subsampling, deduplication or P-value inference is applied.",
+  "axis_note": "Different full x extents are necessary for primary and sensitivity figures; both panels within each figure have identical axes. Both figures share y axes and density levels.",
+  "density_note": "Gaussian KDE is a display summary. Its unbounded kernels may extend beyond physical data bounds; observed points remain within the verified data ranges.",
+  "primary_CDS": {
+    "records": 21639,
+    "genes": 21639,
+    "native_R_rho": -0.7478035517659234,
+    "recomputed_rho": -0.7478035517659233,
+    "x_range": [
+      0.0,
+      2.5811018614270265
+    ],
+    "y_range": [
+      -2.2071064348624545,
+      2.0000000043429447
+    ],
+    "sha256": "44a9586ec75f9b312894eedd950a5f9a3988076e02e7f0d53f925dd402b3ba03",
+    "density": {
+      "method": "scipy.stats.gaussian_kde, Gaussian kernel, Scott bandwidth rule",
+      "bandwidth_factor": 0.1894351075398673,
+      "bandwidth_covariance": [
+        [
+          0.002669903808300078,
+          -0.009128229128883118
+        ],
+        [
+          -0.009128229128883118,
+          0.04934936838581772
+        ]
+      ],
+      "grid_shape": [
+        240,
+        240
+      ],
+      "sample_count": 21639,
+      "normalization": "Each panel's estimated density has unit integral over the plane.",
+      "interpretation": "Descriptive smoothing only; no samples were selected, weighted or omitted for KDE."
+    },
+    "density_grid_max": 2.382801726565428,
+    "axes_xlim": [
+      -0.055,
+      2.75
+    ],
+    "axes_ylim": [
+      -2.4,
+      2.25
+    ],
+    "points_inside_axes": 21639
+  },
+  "primary_Promoter": {
+    "records": 18606,
+    "genes": 18606,
+    "native_R_rho": -0.3989073447638019,
+    "recomputed_rho": -0.39890734476380196,
+    "x_range": [
+      0.025157099798969615,
+      2.5904482195564436
+    ],
+    "y_range": [
+      -2.0201499954462205,
+      2.0000000043429447
+    ],
+    "sha256": "fa28f66017c921d44e191d12b7b0fa9acdc66d9e74deabe0728e059f46febcc1",
+    "density": {
+      "method": "scipy.stats.gaussian_kde, Gaussian kernel, Scott bandwidth rule",
+      "bandwidth_factor": 0.19426347980145572,
+      "bandwidth_covariance": [
+        [
+          0.0028606397045118294,
+          -0.004327858978149826
+        ],
+        [
+          -0.004327858978149826,
+          0.03324551928159299
+        ]
+      ],
+      "grid_shape": [
+        240,
+        240
+      ],
+      "sample_count": 18606,
+      "normalization": "Each panel's estimated density has unit integral over the plane.",
+      "interpretation": "Descriptive smoothing only; no samples were selected, weighted or omitted for KDE."
+    },
+    "density_grid_max": 1.0195776453551828,
+    "axes_xlim": [
+      -0.055,
+      2.75
+    ],
+    "axes_ylim": [
+      -2.4,
+      2.25
+    ],
+    "points_inside_axes": 18606
+  },
+  "sensitivity_CDS": {
+    "records": 42967,
+    "genes": 21705,
+    "native_R_rho": -0.706191891830405,
+    "recomputed_rho": -0.7061918918304049,
+    "x_range": [
+      0.0,
+      2.5811018614270265
+    ],
+    "y_range": [
+      -2.2071064348624545,
+      2.0000000043429447
+    ],
+    "sha256": "02a4401d09c86474ab9d938573c81b7ba8e29de717d9d9305f010386eb4ce178",
+    "density": {
+      "method": "scipy.stats.gaussian_kde, Gaussian kernel, Scott bandwidth rule",
+      "bandwidth_factor": 0.16897047619971148,
+      "bandwidth_covariance": [
+        [
+          0.0019898518031430962,
+          -0.007012650080904305
+        ],
+        [
+          -0.007012650080904304,
+          0.03942052444502145
+        ]
+      ],
+      "grid_shape": [
+        240,
+        320
+      ],
+      "sample_count": 42967,
+      "normalization": "Each panel's estimated density has unit integral over the plane.",
+      "interpretation": "Descriptive smoothing only; no samples were selected, weighted or omitted for KDE."
+    },
+    "density_grid_max": 3.096116318393934,
+    "axes_xlim": [
+      -0.082,
+      4.1
+    ],
+    "axes_ylim": [
+      -2.4,
+      2.25
+    ],
+    "points_inside_axes": 42967
+  },
+  "sensitivity_Promoter": {
+    "records": 35965,
+    "genes": 19223,
+    "native_R_rho": -0.519311431573099,
+    "recomputed_rho": -0.5193114315730989,
+    "x_range": [
+      0.02012102757846391,
+      3.988986642526258
+    ],
+    "y_range": [
+      -2.0201499954462205,
+      2.0000000043429447
+    ],
+    "sha256": "04c0e31597a4e127f3e3d51a7fcbfc959d7d1d54aa964dd18e144c196a399e30",
+    "density": {
+      "method": "scipy.stats.gaussian_kde, Gaussian kernel, Scott bandwidth rule",
+      "bandwidth_factor": 0.17405506104281873,
+      "bandwidth_covariance": [
+        [
+          0.0027171455127404033,
+          -0.005075741919621121
+        ],
+        [
+          -0.005075741919621121,
+          0.030586054852181323
+        ]
+      ],
+      "grid_shape": [
+        240,
+        320
+      ],
+      "sample_count": 35965,
+      "normalization": "Each panel's estimated density has unit integral over the plane.",
+      "interpretation": "Descriptive smoothing only; no samples were selected, weighted or omitted for KDE."
+    },
+    "density_grid_max": 0.9568328670177769,
+    "axes_xlim": [
+      -0.082,
+      4.1
+    ],
+    "axes_ylim": [
+      -2.4,
+      2.25
+    ],
+    "points_inside_axes": 35965
+  },
+  "shared_contour_levels": [
+    0.05,
+    0.25,
+    0.5,
+    0.75,
+    1.0,
+    1.25,
+    1.5,
+    1.75,
+    2.0,
+    2.25,
+    2.5,
+    2.75,
+    3.0,
+    3.25
+  ]
+}

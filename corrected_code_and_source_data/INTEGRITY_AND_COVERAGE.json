@@ -1,0 +1,366 @@
+{
+  "status": "assembled_from_completed_native_R_figure_exports",
+  "native_R_run": "peerj_r_figures._fcmvdug",
+  "native_R_export_completed": true,
+  "native_R_log_contains_warnings": false,
+  "scientific_models_rerun_during_packaging": false,
+  "figures_rerendered_during_packaging": false,
+  "current_figure_renderer": "R / Cairo",
+  "figure_publication_designations": [
+    "1",
+    "2",
+    "4",
+    "S1",
+    "S3",
+    "S4"
+  ],
+  "current_export_formats": [
+    "vector PDF",
+    "180-dpi PNG preview"
+  ],
+  "current_exports": [
+    {
+      "path": "figures_1_2/Figure1_corrected.pdf",
+      "bytes": 27335,
+      "SHA256": "f6e6435ebd6e3d03f6fe348ccd3afc0c534787a8e17a2fb8ad06d5fe8a3775a5"
+    },
+    {
+      "path": "figures_1_2/Figure1_corrected.png",
+      "bytes": 177688,
+      "SHA256": "72574cedfe4a231a7010e0064723292cb122b34d963be81f86ab68c0733e5996"
+    },
+    {
+      "path": "figures_1_2/Figure2_corrected.pdf",
+      "bytes": 741075,
+      "SHA256": "c5d6fa38e5fd8308d3bc9124cac0e31bb536e4e1852341c1c14f9dad3763e169"
+    },
+    {
+      "path": "figures_1_2/Figure2_corrected.png",
+      "bytes": 280257,
+      "SHA256": "b93d1e16a59bb177315b129d2e6b1a3bd791d7d3f5f6e8f98dc314311c841ef4"
+    },
+    {
+      "path": "figures_4_s3/Figure_4_corrected.pdf",
+      "bytes": 281345,
+      "SHA256": "188a04b966d4e2666cd39c99f48072496dbb959061e05d3498a85bb53df61fd0"
+    },
+    {
+      "path": "figures_4_s3/Figure_4_corrected.png",
+      "bytes": 367791,
+      "SHA256": "858e6828b8df305f768c9daa72d8a98d5a1204ad6b6c0583321018db28febf56"
+    },
+    {
+      "path": "figures_s1/Figure_S1_corrected.pdf",
+      "bytes": 1314329,
+      "SHA256": "440d2414fdddcd9937b9781a202b112bda0cacc811d61e8fd28ba7741d9a61c9"
+    },
+    {
+      "path": "figures_s1/Figure_S1_corrected.png",
+      "bytes": 282326,
+      "SHA256": "3b293afac7dd1e848016a96efbdaa7217accbebe8567a112b6f840839da4edae"
+    },
+    {
+      "path": "figures_4_s3/Figure_S3_corrected.pdf",
+      "bytes": 244632,
+      "SHA256": "624db6d4f253c1612c7a5664727cc9ca06032c862b423f612db45168f1bd6ce4"
+    },
+    {
+      "path": "figures_4_s3/Figure_S3_corrected.png",
+      "bytes": 790704,
+      "SHA256": "f03948a584766973f73bfadba4f122f17076a7f8a928e329e8388d9266f9700b"
+    },
+    {
+      "path": "figures_s1/Figure_S4_all_transcripts_sensitivity.pdf",
+      "bytes": 1942413,
+      "SHA256": "2b717e27f9c8cac201b04d0a24b063e178f20e337ed96ffdc101b44570676e80"
+    },
+    {
+      "path": "figures_s1/Figure_S4_all_transcripts_sensitivity.png",
+      "bytes": 270128,
+      "SHA256": "8053468423b260670eb3002da77e25bbdd84103f239104dc525035994da55bad"
+    }
+  ],
+  "executed_R_source_pins": [
+    {
+      "path": "r_plotting/render_figures.R",
+      "SHA256": "109970c8ea9788bc9a47edb65c2b99fbb39819d78a29d3a9b960011b7203c8a6",
+      "native_run": "peerj_r_figures._fcmvdug",
+      "executed_source_byte_identical": true
+    },
+    {
+      "path": "r_plotting/render_figures_1_2.R",
+      "SHA256": "2b1cce12fe09583264b6e4d2d62120521717d8acb7956b404ba6f5ab3d3703a3",
+      "native_run": "peerj_r_figures._fcmvdug",
+      "executed_source_byte_identical": true
+    },
+    {
+      "path": "r_plotting/render_figures_4_s3.R",
+      "SHA256": "064105bcf0deabe57a64a072843eca9bbc51ed318c82f49650d2a3cd63171be8",
+      "native_run": "peerj_r_figures._fcmvdug",
+      "executed_source_byte_identical": true
+    },
+    {
+      "path": "r_plotting/render_figures_s1_s4.R",
+      "SHA256": "457667ad2004ed20baed51d72c8cbdfd4920a74ab7ddd6382a02d9e9c5d9d544",
+      "native_run": "peerj_r_figures._fcmvdug",
+      "executed_source_byte_identical": true
+    }
+  ],
+  "native_plotting_input_tables_unchanged": [
+    {
+      "path": "figures_1_2/source_data/Figure1_MC09_summed_TPM_final.tsv",
+      "SHA256": "ebc66d0a1f8e6b20cc1b81c000e75f1329386ee27839435efb204c546d2cf3ba",
+      "unchanged": true
+    },
+    {
+      "path": "figures_1_2/source_data/Figure2C_MC24_MC24_states_final.tsv",
+      "SHA256": "2ac7e6a7de774c6dc086a38a4173ae3ee0cd6db80055c9b7a10614640b844e2c",
+      "unchanged": true
+    },
+    {
+      "path": "figures_1_2/figure_data/Figure2B_plotted_gene_values.tsv.gz",
+      "SHA256": "e25d61a0ce870afa1dced514dfeb9991c384e637e66705dac6985b761a423a08",
+      "unchanged": true
+    },
+    {
+      "path": "figures_1_2/figure_data/Figure2AB_gene_counts_expression_statistics.tsv",
+      "SHA256": "fd32f503020903e12905fdcc904fc7bdc6948aa899ca68ca83114e3dad62e3bb",
+      "unchanged": true
+    },
+    {
+      "path": "figures_4_s3/data/DML_union_fdr05_final_plot_data.tsv.gz",
+      "SHA256": "d93883c6e6318ae12d5da5c1f2130f938a41cbdeaa579fbb1dbce53c876e8aa8",
+      "unchanged": true
+    },
+    {
+      "path": "figures_4_s3/data/region_composition_all_and_eligibility_backgrounds.tsv",
+      "SHA256": "53188db159c832e6903499ca27197d5141d9510d3fef2645165d4b22fb942d08",
+      "unchanged": true
+    },
+    {
+      "path": "figures_4_s3/data/region_enrichment_selected_vs_remainder.tsv",
+      "SHA256": "ed3fc4415eadcf9703e40528e33c81e4816008f007817d9006c504e081557dd2",
+      "unchanged": true
+    },
+    {
+      "path": "figures_4_s3/data/figure_column_order.tsv",
+      "SHA256": "d29d70f46e33d75403750f961f2e5564470d4e7fd1a65df46ed9a6aa902a8578",
+      "unchanged": true
+    },
+    {
+      "path": "figures_s1/data/S1_primary_CDS_verified_plot_data.tsv.gz",
+      "SHA256": "44a9586ec75f9b312894eedd950a5f9a3988076e02e7f0d53f925dd402b3ba03",
+      "unchanged": true
+    },
+    {
+      "path": "figures_s1/data/S1_primary_Promoter_verified_plot_data.tsv.gz",
+      "SHA256": "fa28f66017c921d44e191d12b7b0fa9acdc66d9e74deabe0728e059f46febcc1",
+      "unchanged": true
+    },
+    {
+      "path": "figures_s1/data/S1_sensitivity_CDS_verified_plot_data.tsv.gz",
+      "SHA256": "02a4401d09c86474ab9d938573c81b7ba8e29de717d9d9305f010386eb4ce178",
+      "unchanged": true
+    },
+    {
+      "path": "figures_s1/data/S1_sensitivity_Promoter_verified_plot_data.tsv.gz",
+      "SHA256": "04c0e31597a4e127f3e3d51a7fcbfc959d7d1d54aa964dd18e144c196a399e30",
+      "unchanged": true
+    },
+    {
+      "path": "figures_s1/data/S1_verified_correlation_summary.tsv",
+      "SHA256": "0827a8fcf1a47a1737376e8b680634ebd524c3258db350f2b8dacc62ee6a6cc0",
+      "unchanged": true
+    },
+    {
+      "path": "figures_4_s3/display_data/DML_publication_age_trajectory_means.tsv",
+      "SHA256": "9b6090d627dab058d1f885fe6c31856d64a2fdab60e38cbd044376c002e255e6",
+      "unchanged": true
+    },
+    {
+      "path": "figures_4_s3/display_data/DML_publication_region_composition_within_trend.tsv",
+      "SHA256": "fb8807e134bae1465962feae85e437ff67e1b670ad260942c90adef3f9048aad",
+      "unchanged": true
+    },
+    {
+      "path": "figures_4_s3/display_data/heatmap_display_loci.tsv",
+      "SHA256": "1c5639728460943725927f8d89600e6e82143cd1951bc1612af07a121f6fc7b6",
+      "unchanged": true
+    },
+    {
+      "path": "figures_4_s3/display_data/paired_heatmap_values.tsv.gz",
+      "SHA256": "8f1dd967eb66f8e26c4dc7ad671e60cf824bb05eb35f015b4921e9954123d84a",
+      "unchanged": true
+    },
+    {
+      "path": "figures_4_s3/display_data/paired_trajectory_values.tsv.gz",
+      "SHA256": "57148b5585b677ddbdd551524709d441576bf997f4eb1b36f030b863379954ee",
+      "unchanged": true
+    },
+    {
+      "path": "figures_4_s3/display_data/trajectory_display_loci.tsv",
+      "SHA256": "62981aa771af36487d33cafcd3703eb11e46d6a80d78c9cfdfe20f9122f19515",
+      "unchanged": true
+    }
+  ],
+  "all_preserved_scientific_and_data_artifact_count": 121,
+  "all_preserved_scientific_and_data_artifacts_byte_identical": true,
+  "protected_artifacts": [
+    "tables/TableS2_corrected_replacement.csv",
+    "tables/TableS3_corrected_replacement.csv",
+    "tables/TableS5_corrected_replacement.csv",
+    "tables/README.md",
+    "scientific_scripts/execution_source_pins.json",
+    "figures_s1/data/S1_sensitivity_Promoter_verified_plot_data.tsv.gz",
+    "figures_s1/data/S1_primary_CDS_verified_plot_data.tsv.gz",
+    "figures_s1/data/S1_primary_Promoter_verified_plot_data.tsv.gz",
+    "figures_s1/data/S1_verified_correlation_summary.tsv",
+    "figures_s1/data/S1_sensitivity_CDS_verified_plot_data.tsv.gz",
+    "figures_4_s3/data/DML_union_fdr05_complete_plot_data.tsv.gz",
+    "figures_4_s3/data/DML_age_trajectory_means.tsv",
+    "figures_4_s3/data/figure_column_order.tsv",
+    "figures_4_s3/data/DML_region_composition_within_trend_final.tsv",
+    "figures_4_s3/data/DML_age_trajectory_means_final_raw_and_z.tsv",
+    "figures_4_s3/data/region_composition_all_and_eligibility_backgrounds.tsv",
+    "figures_4_s3/data/DML_region_composition_within_trend.tsv",
+    "figures_4_s3/data/DML_union_fdr05_final_plot_data.tsv.gz",
+    "figures_4_s3/data/region_enrichment_selected_vs_remainder.tsv",
+    "figures_4_s3/display_data/DML_publication_region_composition_within_trend.tsv",
+    "figures_4_s3/display_data/heatmap_display_loci.tsv",
+    "figures_4_s3/display_data/paired_heatmap_values.tsv.gz",
+    "figures_4_s3/display_data/trajectory_display_loci.tsv",
+    "figures_4_s3/display_data/paired_trajectory_values.tsv.gz",
+    "figures_4_s3/display_data/DML_publication_age_trajectory_means.tsv",
+    "scientific_results/dss_final_trends/DSS_original_field_preservation.tsv",
+    "scientific_results/dss_final_trends/DSS_native_and_final_trend_counts.tsv",
+    "scientific_results/dss_final_trends/DSS_tolerance_sensitivity.tsv",
+    "scientific_results/dss_final_trends/DML_region_composition_within_trend_final.tsv",
+    "scientific_results/dss_final_trends/DSS_ratio_interpretations_not_read_counts.tsv",
+    "scientific_results/dss_final_trends/DSS_trend_precision_finalization.json",
+    "scientific_results/dss_final_trends/DSS_three_locus_trend_correction_ledger.tsv",
+    "scientific_results/dss_final_trends/DML_age_trajectory_means_final_raw_and_z.tsv",
+    "scientific_results/s1/S1_counts_by_sequence.tsv",
+    "scientific_results/s1/package_versions.tsv",
+    "scientific_results/s1/S1_primary_CDS_promoter_membership.tsv.gz",
+    "scientific_results/s1/sessionInfo.txt",
+    "scientific_results/s1/S1_Spearman_correlations_unrounded.tsv",
+    "scientific_results/s1/CDS_reference_validation_modes.tsv.gz",
+    "scientific_results/s1/CDS_reviewed_phase_identity_matches.tsv.gz",
+    "scientific_results/s1/S1_exclusion_stage_counts.tsv",
+    "scientific_results/s1/input_manifest.tsv",
+    "scientific_results/s1/input_manifest_after.tsv",
+    "scientific_results/dss/DSS_key_counts.tsv",
+    "scientific_results/dss/design_matrix.tsv",
+    "scientific_results/dss/annotation_feature_counts.tsv",
+    "scientific_results/dss/coverage_by_sample.tsv",
+    "scientific_results/dss/analysis_sample_map.tsv",
+    "scientific_results/dss/package_versions.tsv",
+    "scientific_results/dss/native_preflight_coverage_patterns.tsv",
+    "scientific_results/dss/DML_age_trajectory_means.tsv",
+    "scientific_results/dss/figure_column_order.tsv",
+    "scientific_results/dss/installed_DSS_functions.R.txt",
+    "scientific_results/dss/sessionInfo.txt",
+    "scientific_results/dss/DSS_eligibility_by_coverage_pattern.tsv",
+    "scientific_results/dss/design.tsv",
+    "scientific_results/dss/region_composition_all_and_eligibility_backgrounds.tsv",
+    "scientific_results/dss/DSS_eligibility_by_region.tsv",
+    "scientific_results/dss/coverage_and_methylation_by_region.tsv",
+    "scientific_results/dss/input_manifest.tsv",
+    "scientific_results/dss/DSS_test_counts.tsv",
+    "scientific_results/dss/DML_region_composition_within_trend.tsv",
+    "scientific_results/dss/input_manifest_after.tsv",
+    "scientific_results/dss/region_enrichment_selected_vs_remainder.tsv",
+    "scientific_results/global/global_methylation_summary.tsv",
+    "scientific_results/global/retention_by_sequence.tsv",
+    "scientific_results/global/source_fingerprints.tsv",
+    "scientific_results/global/corrected_object_files.tsv",
+    "scientific_results/global/corrected_input_summary.tsv",
+    "scientific_results/global/source_files.tsv",
+    "scientific_results/global/sample_identities.tsv",
+    "scientific_results/global/global_methylation_by_sample.tsv",
+    "scientific_results/global/session_info.txt",
+    "scientific_results/global/source_inputs_unchanged.tsv",
+    "scientific_results/regional/MC24_exact_0.1_boundary_genes.tsv",
+    "scientific_results/regional/MC24_interaction_model.txt",
+    "scientific_results/regional/state_AB_MC24_counts.tsv",
+    "scientific_results/regional/MC24_interaction_model_fit.tsv",
+    "scientific_results/regional/sequence_feature_counts.tsv",
+    "scientific_results/regional/expression_category_crosswalk_all_mapped.tsv",
+    "scientific_results/regional/package_versions.tsv",
+    "scientific_results/regional/expression_max_vs_sum_by_gene.tsv.gz",
+    "scientific_results/regional/sessionInfo.txt",
+    "scientific_results/regional/MC24_partial_correlations.tsv",
+    "scientific_results/regional/MC24_interaction_model_coefficients.tsv",
+    "scientific_results/regional/new6_provenance.txt",
+    "scientific_results/regional/TableS2_per_sample_sensitivity_unrounded.tsv",
+    "scientific_results/regional/regional_duplicate_gene_ids_first_retained.tsv",
+    "scientific_results/regional/state_AB_expression_summaries.tsv",
+    "scientific_results/regional/input_manifest.tsv",
+    "scientific_results/regional/regional_methylation_all_genes.tsv.gz",
+    "scientific_results/regional/regional_methylation_expression_states.tsv.gz",
+    "scientific_results/regional/TableS3_threshold_sensitivity_unrounded.tsv",
+    "scientific_results/regional/input_manifest_after.tsv",
+    "scientific_results/regional/expression_mapping_audit.tsv",
+    "figures_1_2/figure_data/Figure1B_plotted_summary_first1percent.tsv",
+    "figures_1_2/figure_data/Figure2C_plotted_summary.tsv",
+    "figures_1_2/figure_data/Figure2AB_gene_counts_expression_statistics.tsv",
+    "figures_1_2/figure_data/Figure2B_plotted_gene_values.tsv.gz",
+    "figures_1_2/figure_data/Figure1A_plotted_summary.tsv",
+    "figures_1_2/source_data/Figure2C_MC24_MC24_states_final.tsv",
+    "figures_1_2/source_data/source_manifest.json",
+    "figures_1_2/source_data/Figure2_MC24_state_gene_counts.tsv",
+    "figures_1_2/source_data/Figure1_MC09_summed_TPM_final.tsv",
+    "figures_1_2/source_data/final_figure_gene_group_map.tsv.gz",
+    "figures_1_2/source_data/Figure1_TSS_zoom_final.tsv",
+    "figures_1_2/source_data/regional_methylation_expression_states.tsv.gz",
+    "figures_1_2/source_data/Figure1_summed_TPM_gene_counts.tsv",
+    "scientific_scripts/global_regional/peerj_compare_masks.py",
+    "scientific_scripts/global_regional/peerj_rebuild_bsseq.R",
+    "scientific_scripts/global_regional/peerj_preflight.R",
+    "scientific_scripts/global_regional/peerj_regional_rebuild.R",
+    "scientific_scripts/global_regional/run_followup.py",
+    "scientific_scripts/global_regional/peerj_run_helpers.py",
+    "scientific_scripts/s1/reviewed_phase_rules.json",
+    "scientific_scripts/s1/peerj_s1_rebuild.R",
+    "scientific_scripts/profiles/peerj_finalize_profiles.R",
+    "scientific_scripts/dss/peerj_dss_rebuild.R",
+    "scientific_scripts/dss/peerj_dss_environment.R",
+    "scientific_scripts/dss/finalize_dss_trend_precision.py",
+    "scientific_scripts/dss/reproduce_stable_trend_rule.R"
+  ],
+  "unchanged_publication_tables": [
+    "TableS2_corrected_replacement.csv",
+    "TableS3_corrected_replacement.csv",
+    "TableS5_corrected_replacement.csv"
+  ],
+  "current_notebooks": "R-kernel source wrappers; not executed during packaging; call the exact native-executed R sources",
+  "shell_entry_syntax_checked": true,
+  "old_rendering_records": "history/interim_matplotlib/",
+  "old_current_image_assets_replaced": [
+    "figures_1_2/Figure2_corrected.png",
+    "figures_1_2/Figure2_corrected.pdf",
+    "figures_1_2/Figure2_corrected.svg",
+    "figures_1_2/Figure1_corrected.svg",
+    "figures_1_2/Figure1_corrected.png",
+    "figures_1_2/Figure1_corrected.pdf",
+    "figures_1_2/rendered/Figure2_corrected.png",
+    "figures_1_2/rendered/Figure1_corrected.png",
+    "figures_s1/Figure_S1_all_transcripts_sensitivity.png",
+    "figures_s1/Figure_S1_all_transcripts_sensitivity.svg",
+    "figures_s1/Figure_S1_all_transcripts_sensitivity_preview.png",
+    "figures_s1/Figure_S1_corrected.svg",
+    "figures_s1/Figure_S1_corrected.pdf",
+    "figures_s1/Figure_S1_all_transcripts_sensitivity.pdf",
+    "figures_s1/Figure_S1_corrected.png",
+    "figures_s1/Figure_S1_corrected_preview.png",
+    "figures_4_s3/Figure_S3_corrected_preview.png",
+    "figures_4_s3/Figure_S3_corrected.svg",
+    "figures_4_s3/Figure_S3_corrected.pdf",
+    "figures_4_s3/Figure_4_corrected.svg",
+    "figures_4_s3/Figure_S3_corrected.png",
+    "figures_4_s3/Figure_4_corrected_preview.png",
+    "figures_4_s3/Figure_4_corrected.pdf",
+    "figures_4_s3/Figure_4_corrected.png"
+  ],
+  "external_input_limit": "This corrected component does not contain large upstream raw/reference/BSseq inputs or the complete original QC, diversity and GAM repository. Preserve those unchanged original components when preparing the complete release."
+}

@@ -1,0 +1,31 @@
+{
+  "renderer": "native R / Cairo",
+  "native_run": "peerj_r_figures._fcmvdug",
+  "native_export_status": "completed_without_warnings",
+  "scientific_source_values_preserved": true,
+  "source_R_directory": "../r_plotting/",
+  "native_numerical_reports": "rendering_data/",
+  "current_exports": [
+    {
+      "path": "figures_4_s3/Figure_4_corrected.pdf",
+      "bytes": 281345,
+      "SHA256": "188a04b966d4e2666cd39c99f48072496dbb959061e05d3498a85bb53df61fd0"
+    },
+    {
+      "path": "figures_4_s3/Figure_4_corrected.png",
+      "bytes": 367791,
+      "SHA256": "858e6828b8df305f768c9daa72d8a98d5a1204ad6b6c0583321018db28febf56"
+    },
+    {
+      "path": "figures_4_s3/Figure_S3_corrected.pdf",
+      "bytes": 244632,
+      "SHA256": "624db6d4f253c1612c7a5664727cc9ca06032c862b423f612db45168f1bd6ce4"
+    },
+    {
+      "path": "figures_4_s3/Figure_S3_corrected.png",
+      "bytes": 790704,
+      "SHA256": "f03948a584766973f73bfadba4f122f17076a7f8a928e329e8388d9266f9700b"
+    }
+  ],
+  "fresh_reproduction_requires_visual_review": true
+}

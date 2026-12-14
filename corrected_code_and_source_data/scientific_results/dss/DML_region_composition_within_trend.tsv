@@ -1,0 +1,10 @@
+trend	region	N	trend_total	proportion_within_trend
+Increasing	Gene Body	1007	1506	0.66865869853917659
+Decreasing	Gene Body	1128	1913	0.58964976476738107
+Flat/Irregular	Gene Body	10829	16817	0.64393173574359275
+Increasing	5' Regulatory Region	62	1506	0.041168658698539175
+Decreasing	5' Regulatory Region	85	1913	0.044432828018818607
+Flat/Irregular	5' Regulatory Region	764	16817	0.045430219420824168
+Increasing	Intergenic	437	1506	0.29017264276228422
+Decreasing	Intergenic	700	1913	0.36591740721380034
+Flat/Irregular	Intergenic	5224	16817	0.31063804483558305

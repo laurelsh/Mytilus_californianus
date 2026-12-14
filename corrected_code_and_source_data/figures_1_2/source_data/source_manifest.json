@@ -1,0 +1,44 @@
+[
+  {
+    "file": "Figure1_MC09_summed_TPM_final.tsv",
+    "original_source": "tmp/final_return_sn6dxmr4/profiles/reports/Figure1_MC09_summed_TPM_final.tsv",
+    "bytes": 49502,
+    "SHA256": "ebc66d0a1f8e6b20cc1b81c000e75f1329386ee27839435efb204c546d2cf3ba"
+  },
+  {
+    "file": "Figure1_TSS_zoom_final.tsv",
+    "original_source": "tmp/final_return_sn6dxmr4/profiles/reports/Figure1_TSS_zoom_final.tsv",
+    "bytes": 2640,
+    "SHA256": "f370fcbfd48951e087d1a5a3339caa9affbbd94c747cdcdbde061f5daa59396f"
+  },
+  {
+    "file": "Figure2C_MC24_MC24_states_final.tsv",
+    "original_source": "tmp/final_return_sn6dxmr4/profiles/reports/Figure2C_MC24_MC24_states_final.tsv",
+    "bytes": 71065,
+    "SHA256": "2ac7e6a7de774c6dc086a38a4173ae3ee0cd6db80055c9b7a10614640b844e2c"
+  },
+  {
+    "file": "Figure1_summed_TPM_gene_counts.tsv",
+    "original_source": "tmp/final_return_sn6dxmr4/profiles/reports/Figure1_summed_TPM_gene_counts.tsv",
+    "bytes": 65,
+    "SHA256": "23b9523e30a70a3e05ec7984bdbd39a9042e8354496bb3eabd35e641a446e1fa"
+  },
+  {
+    "file": "Figure2_MC24_state_gene_counts.tsv",
+    "original_source": "tmp/final_return_sn6dxmr4/profiles/reports/Figure2_MC24_state_gene_counts.tsv",
+    "bytes": 129,
+    "SHA256": "c257026efc4e45547c48bb599137f129a25fb9448029e38d185d5469c214ea60"
+  },
+  {
+    "file": "final_figure_gene_group_map.tsv.gz",
+    "original_source": "tmp/final_return_sn6dxmr4/profiles/reports/final_figure_gene_group_map.tsv.gz",
+    "bytes": 267372,
+    "SHA256": "6f6eecde7cf4a1f1e322a80533fe9fec75a12cf5e3b9521163b50af22a15124c"
+  },
+  {
+    "file": "regional_methylation_expression_states.tsv.gz",
+    "original_source": "tmp/followup_g5znar5z/regional_analysis/reports/regional_methylation_expression_states.tsv.gz",
+    "bytes": 2275536,
+    "SHA256": "bfdd9392acf79a19f8a642e2bd4d8417161b4c43bba87ce4e744fe70e7bc5405"
+  }
+]

@@ -1,0 +1,169 @@
+{
+  "source_sha256": {
+    "DML_union_fdr05_final_plot_data.tsv.gz": "d93883c6e6318ae12d5da5c1f2130f938a41cbdeaa579fbb1dbce53c876e8aa8",
+    "region_composition_all_and_eligibility_backgrounds.tsv": "53188db159c832e6903499ca27197d5141d9510d3fef2645165d4b22fb942d08",
+    "DML_age_trajectory_means_final_raw_and_z.tsv": "bcc9f0e780feceb6c9e576a095a9ca2a893e8e12836382c9cba1424a04f85355",
+    "figure_column_order.tsv": "d29d70f46e33d75403750f961f2e5564470d4e7fd1a65df46ed9a6aa902a8578",
+    "DML_age_trajectory_means.tsv": "f8bd4f31b69e29e3dce7c799c2e2c404f89a24237377003a780b16022ee4c1e7",
+    "region_enrichment_selected_vs_remainder.tsv": "ed3fc4415eadcf9703e40528e33c81e4816008f007817d9006c504e081557dd2",
+    "DML_region_composition_within_trend.tsv": "2abd34e39b9526552ab562e6ef90e4b8c788dea8e9f737dc1f10f409b020acab",
+    "DML_union_fdr05_complete_plot_data.tsv.gz": "49e4be944fab84fbcf7d1375ca5e6ca8838d558dc1e005cc4b94d974da4c56ed",
+    "DML_region_composition_within_trend_final.tsv": "21e88d32794f7e7e0fa0e78c9918cb107711ed7ac805d4c66bcb2dfae852b38c"
+  },
+  "runtime": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "matplotlib": "3.10.8"
+  },
+  "publication_trend_counts": {
+    "Flat/Irregular": 16820,
+    "Decreasing": 1910,
+    "Increasing": 1506
+  },
+  "native_trend_counts": {
+    "Flat/Irregular": 16817,
+    "Decreasing": 1913,
+    "Increasing": 1506
+  },
+  "trend_assignment_changes": 3,
+  "trend_precision_rule": "Adjacent class-mean differences with absolute value <=1e-12 are numerical ties; Increasing requires both differences >1e-12, Decreasing both <-1e-12. Endpoint absolute change >=0.10 is unchanged. Exactly three native roundoff-only Decreasing assignments become Flat/Irregular; model tests and all numerical measurements are unchanged.",
+  "sampler": {
+    "generator": "numpy.random.Generator(numpy.random.MT19937(1))",
+    "seed": 1,
+    "algorithm": "Sort full reviewed union by native row_index; sample 6000 without replacement with no stratification; sort display rows by Increasing, Decreasing, Flat/Irregular then row_index. Continue the same generator through those three trends, sampling 400 without replacement within each. The paired raw and standardized views use these same recorded IDs and orders.",
+    "R_compatibility": "Not claimed to reproduce R sample(); corrected union and trend assignments differ from the historical figure population."
+  },
+  "gray_trajectory_counts": {
+    "Increasing": 400,
+    "Decreasing": 400,
+    "Flat/Irregular": 400
+  },
+  "colored_means": "Computed at each age class using all finite per-locus values in each full trend class, not only displayed gray lines.",
+  "missing_values": "Individual missing betas are a separate pale-gold heatmap color. Missing class means remain missing and cannot be connected across by the trajectory plot.",
+  "uncertainty": "No SEM or uncertainty interval across CpG loci is shown; loci are not biological replicates.",
+  "FDR": "BH <=0.05 separately in two DSS contrasts, then union. No new joint union FDR claim.",
+  "primary_background": "All 23,536,296 retained CpGs, including loci without observed methylation or finite tests. Eligibility sensitivities remain separate.",
+  "Figure_4": {
+    "panel_A_enrichment_annotations": [
+      {
+        "source": "Methylated_CpGs_mean_beta_ge_0.5",
+        "region": "Gene Body",
+        "direction": "\u2191",
+        "stars": "***",
+        "OR_conditional": 6.104697384193615,
+        "native_q_BH_three_regions": 0.0
+      },
+      {
+        "source": "Methylated_CpGs_mean_beta_ge_0.5",
+        "region": "5' Regulatory Region",
+        "direction": "\u2193",
+        "stars": "***",
+        "OR_conditional": 0.7438019173560646,
+        "native_q_BH_three_regions": 0.0
+      },
+      {
+        "source": "Methylated_CpGs_mean_beta_ge_0.5",
+        "region": "Intergenic",
+        "direction": "\u2193",
+        "stars": "***",
+        "OR_conditional": 0.1569933895154189,
+        "native_q_BH_three_regions": 0.0
+      },
+      {
+        "source": "DML_union",
+        "region": "Gene Body",
+        "direction": "\u2191",
+        "stars": "***",
+        "OR_conditional": 2.3997216691730885,
+        "native_q_BH_three_regions": 0.0
+      },
+      {
+        "source": "DML_union",
+        "region": "5' Regulatory Region",
+        "direction": "\u2193",
+        "stars": "***",
+        "OR_conditional": 0.8918804915371383,
+        "native_q_BH_three_regions": 0.0006386850655394667
+      },
+      {
+        "source": "DML_union",
+        "region": "Intergenic",
+        "direction": "\u2193",
+        "stars": "***",
+        "OR_conditional": 0.41719510169341156,
+        "native_q_BH_three_regions": 0.0
+      }
+    ],
+    "panel_B_heatmap": {
+      "loci": 6000,
+      "displayed_trend_counts": {
+        "Increasing": 443,
+        "Decreasing": 551,
+        "Flat/Irregular": 5006
+      },
+      "matrix_shape": [
+        6000,
+        6
+      ],
+      "finite_cells": 32524,
+      "missing_cells": 3476,
+      "scale": [
+        -2.1,
+        2.1
+      ],
+      "sample_order": [
+        "MC09",
+        "MC24",
+        "MC14",
+        "MC15",
+        "MC18",
+        "MC19"
+      ],
+      "interpolation": "none",
+      "heatmap_locus_SHA256": "75d7c67f8b6360f5f26db9cdd3cf793eb784aa72505ec7e044d53c9f09b7b8da"
+    }
+  },
+  "Figure_S3": {
+    "panel_A_heatmap": {
+      "loci": 6000,
+      "displayed_trend_counts": {
+        "Increasing": 443,
+        "Decreasing": 551,
+        "Flat/Irregular": 5006
+      },
+      "matrix_shape": [
+        6000,
+        6
+      ],
+      "finite_cells": 32524,
+      "missing_cells": 3476,
+      "scale": [
+        0,
+        1
+      ],
+      "sample_order": [
+        "MC09",
+        "MC24",
+        "MC14",
+        "MC15",
+        "MC18",
+        "MC19"
+      ],
+      "interpolation": "none",
+      "heatmap_locus_SHA256": "75d7c67f8b6360f5f26db9cdd3cf793eb784aa72505ec7e044d53c9f09b7b8da"
+    }
+  },
+  "paired_display_checks": {
+    "heatmap_identifiers_identical": true,
+    "trajectory_identifiers_identical": true,
+    "raw_and_z_draw_from_same_union": true
+  },
+  "display_file_sha256": {
+    "paired_trajectory_values.tsv.gz": "57148b5585b677ddbdd551524709d441576bf997f4eb1b36f030b863379954ee",
+    "heatmap_display_loci.tsv": "1c5639728460943725927f8d89600e6e82143cd1951bc1612af07a121f6fc7b6",
+    "DML_publication_region_composition_within_trend.tsv": "fb8807e134bae1465962feae85e437ff67e1b670ad260942c90adef3f9048aad",
+    "paired_heatmap_values.tsv.gz": "8f1dd967eb66f8e26c4dc7ad671e60cf824bb05eb35f015b4921e9954123d84a",
+    "DML_publication_age_trajectory_means.tsv": "9b6090d627dab058d1f885fe6c31856d64a2fdab60e38cbd044376c002e255e6",
+    "trajectory_display_loci.tsv": "62981aa771af36487d33cafcd3703eb11e46d6a80d78c9cfdfe20f9122f19515"
+  }
+}

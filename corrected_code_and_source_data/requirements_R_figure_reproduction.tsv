@@ -1,0 +1,9 @@
+package	version
+ggplot2	3.5.2
+patchwork	1.3.0
+scales	1.4.0
+pheatmap	1.0.12
+ggplotify	0.1.2
+MASS	7.3.61
+viridisLite	0.4.2
+gtable	0.3.5

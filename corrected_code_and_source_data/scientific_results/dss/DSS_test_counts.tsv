@@ -1,0 +1,3 @@
+contrast	coefficient	rows	finite_statistic	finite_p	finite_fdr	finite_p_and_fdr	finite_all_three	ordinary_NA_p	NaN_p	DML_fdr_le_0.05	selected_nonfinite_stat	all_zero_coverage_with_finite_test
+Intermediate	groupIntermediate	23536296	16645352	16645352	16645352	16645352	16645352	6890944	0	15867	0	0
+Old	groupOld	23536296	16645352	16645352	16645352	16645352	16645352	6890944	0	6415	0	0

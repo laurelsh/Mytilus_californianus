@@ -1,0 +1,7 @@
+metric	value
+TxDb_genes	41296
+TxDb_exons	694961
+transcript_introns	621007
+retained_promoter_ranges	41296
+retained_reduced_body_ranges	38049
+shared_sequence_levels	119

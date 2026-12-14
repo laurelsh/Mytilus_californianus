@@ -1,0 +1,7 @@
+analysis	region	records	unique_genes	Spearman_rho	distinct_feature_signatures	status
+primary_one_transcript_per_gene	CDS	21639	21639	-0.74780355176592339	21639	computed
+all_transcripts_sensitivity	CDS	42967	21705	-0.70619189183040498	36252	computed
+primary_one_transcript_per_gene	Promoter	18606	18606	-0.39890734476380191	18606	computed
+all_transcripts_sensitivity	Promoter	35965	19223	-0.519311431573099	26653	computed
+historical_saved_table	CDS	1830	1319	-0.61711500032595268	1830	computed
+historical_saved_table	Promoter	1143	1143	-0.36730972461861333	1143	computed

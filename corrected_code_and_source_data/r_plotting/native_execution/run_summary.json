@@ -1,0 +1,13 @@
+{
+  "native_run": "peerj_r_figures._fcmvdug",
+  "status": "completed",
+  "started_UTC": "2026-12-14T09:15:22.472234+00:00",
+  "finished_UTC": "2026-12-14T09:15:55.457408+00:00",
+  "six_figures_exported": true,
+  "scientific_analyses_rerun": false,
+  "input_files_unchanged": true,
+  "plotting_code_matches_executed_source": true,
+  "cluster_manifest_SHA256": "0a09306176ea675559b07d9c335da211703f779dbbd2b2b2b4d8cf868e651ae7",
+  "figure_export_log_has_warnings": false,
+  "record_scope": "Native plotting execution; visual review of new reproductions remains a separate step."
+}

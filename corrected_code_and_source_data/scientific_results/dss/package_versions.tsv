@@ -1,0 +1,12 @@
+package	version
+bsseq	1.40.0
+DSS	2.52.0
+GenomicRanges	1.56.2
+GenomicFeatures	1.56.0
+txdbmaker	1.0.1
+IRanges	2.38.1
+GenomeInfoDb	1.40.1
+S4Vectors	0.42.1
+SummarizedExperiment	1.34.0
+AnnotationDbi	1.66.0
+jsonlite	1.8.9

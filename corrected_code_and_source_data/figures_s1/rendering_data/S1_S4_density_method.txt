@@ -1,0 +1,14 @@
+Figure S1 and Figure S4: plotting-only restoration of the original R style.
+Scientific populations and all archived input bytes are unchanged.
+All verified observations are plotted; no cutoff, deduplication, sampling or scientific selection is applied.
+The archived native-R log10(mean methylation percentage + 1e-6) column is read directly. Logs and Spearman correlations are not recalculated.
+Displayed correlations are copied from the archived native_R_Spearman_rho summary and checked against the fixed accepted values.
+Descriptive density now uses ggplot2::stat_density_2d(contour=FALSE,n=200), the original R/MASS::kde2d recipe, using all observations.
+MASS::kde2d uses a product of axis-aligned Gaussian kernels with marginal normal-reference bandwidths; effective Gaussian SD is MASS::bandwidth.nrd/4 in each direction.
+This deliberately differs from the interim Python/SciPy gaussian_kde Scott rule with an empirical full covariance matrix. Contour shape and density heights can therefore change while all observations and reported correlations remain identical.
+The exact 200-by-200 R density grid for each panel is exported. Grid bounds follow the complete observed data range learned by ggplot2; no plotting limits censor the input.
+Filled polygons and line contours use the original R ten-bin contour recipe, alpha=0.40 and contour linewidth=0.9. All four panels share a continuous viridis density color scale; actual contour levels are recorded separately.
+Gray points retain all observations, including isolated observations outside the lowest visible density contour. Primary and sensitivity figures retain their verified full-axis extents.
+Themes, typography, panel borders, shared legend and 10-by-5-inch Cairo PDF canvas follow the original Figure S1 code. Figure S4 uses the same style.
+The title CDS and the corrected methylation-percent axis remain scientifically corrected. Multiple transcript records in Figure S4 are descriptive sensitivity observations, not independent biological replicates.
+PNG files are 180-dpi previews; the PDF files preserve vector points, contours and text.

@@ -1,0 +1,42 @@
+{
+  "status": "assembled_with_exact_scientific_preservation",
+  "figure_publication_designations": [
+    "1",
+    "2",
+    "4",
+    "S1",
+    "S3",
+    "S4"
+  ],
+  "unchanged_figure_code_data_export_files": 75,
+  "unchanged_publication_tables": [
+    "TableS2_corrected_replacement.csv",
+    "TableS3_corrected_replacement.csv",
+    "TableS5_corrected_replacement.csv"
+  ],
+  "all_copied_artifacts_byte_identical": true,
+  "copied_artifact_count": 162,
+  "executed_source_pin_count": 11,
+  "consolidated_notebook_code_cells_unchanged": true,
+  "consolidated_notebook_code_cells_syntax_checked": true,
+  "consolidated_notebook_executed_during_packaging": false,
+  "figures_rerendered_during_packaging": false,
+  "scientific_models_rerun_during_packaging": false,
+  "postprocessing_final_union_SHA256": "d93883c6e6318ae12d5da5c1f2130f938a41cbdeaa579fbb1dbce53c876e8aa8",
+  "postprocessing_native_union_SHA256": "49e4be944fab84fbcf7d1375ca5e6ca8838d558dc1e005cc4b94d974da4c56ed",
+  "postprocessing_final_trends": {
+    "Increasing": 1506,
+    "Decreasing": 1910,
+    "Flat/Irregular": 16820
+  },
+  "numerical_unchanged_scope": "All copied numeric source files, figure source tables, image exports and S2/S3/S5 tables remain byte-identical to their checked delivery versions. The separately supplied completed tie correction changes only three final trend labels; its native-value column hashes are retained.",
+  "excluded_material": [
+    "private communications and chat histories",
+    "author proof-feedback documents",
+    "failed runtime evidence",
+    "working launcher/status logs",
+    "old scientific source versions",
+    "separate developmental profile audit prose"
+  ],
+  "external_input_limit": "Large raw reads/reference FASTA/BSseq objects/full test vectors and cluster metadata are not supplied; figure reproduction is self-contained from the included audited exports with the stated Python packages."
+}

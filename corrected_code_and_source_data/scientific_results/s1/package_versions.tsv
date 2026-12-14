@@ -1,0 +1,13 @@
+package	version
+bsseq	1.40.0
+GenomicRanges	1.56.2
+IRanges	2.38.1
+S4Vectors	0.42.1
+GenomeInfoDb	1.40.1
+SummarizedExperiment	1.34.0
+Biostrings	2.72.1
+Rsamtools	2.20.0
+rtracklayer	1.64.0
+jsonlite	1.8.9
+digest	0.6.37
+data.table	1.16.2

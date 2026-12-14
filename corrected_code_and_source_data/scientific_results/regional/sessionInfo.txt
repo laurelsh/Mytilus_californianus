@@ -1,0 +1,71 @@
+R version 4.4.1 (2024-06-14)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 22.04.5 LTS
+
+Matrix products: default
+BLAS/LAPACK: anaconda3/envs/r/lib/libopenblasp-r0.3.27.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=en_US.UTF-8       LC_NUMERIC=C              
+ [3] LC_TIME=en_US.UTF-8        LC_COLLATE=en_US.UTF-8    
+ [5] LC_MONETARY=en_US.UTF-8    LC_MESSAGES=en_US.UTF-8   
+ [7] LC_PAPER=en_US.UTF-8       LC_NAME=C                 
+ [9] LC_ADDRESS=C               LC_TELEPHONE=C            
+[11] LC_MEASUREMENT=en_US.UTF-8 LC_IDENTIFICATION=C       
+
+time zone: America/Los_Angeles
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats4    stats     graphics  grDevices utils     datasets  methods  
+[8] base     
+
+other attached packages:
+ [1] tibble_3.2.1                tidyr_1.3.1                
+ [3] dplyr_1.1.4                 bsseq_1.40.0               
+ [5] SummarizedExperiment_1.34.0 Biobase_2.64.0             
+ [7] MatrixGenerics_1.16.0       matrixStats_1.4.1          
+ [9] GenomicRanges_1.56.2        GenomeInfoDb_1.40.1        
+[11] IRanges_2.38.1              S4Vectors_0.42.1           
+[13] BiocGenerics_0.50.0        
+
+loaded via a namespace (and not attached):
+ [1] tidyselect_1.2.1          farver_2.1.2             
+ [3] R.utils_2.13.0            Biostrings_2.72.1        
+ [5] bitops_1.0-9              RCurl_1.98-1.16          
+ [7] GenomicAlignments_1.40.0  XML_3.99-0.17            
+ [9] lifecycle_1.0.4           statmod_1.5.0            
+[11] magrittr_2.0.3            compiler_4.4.1           
+[13] rlang_1.1.4               tools_4.4.1              
+[15] utf8_1.2.4                yaml_2.3.10              
+[17] data.table_1.16.2         rtracklayer_1.64.0       
+[19] S4Arrays_1.4.1            bit_4.5.0                
+[21] curl_6.2.3                DelayedArray_0.30.1      
+[23] RColorBrewer_1.1-3        abind_1.4-8              
+[25] BiocParallel_1.38.0       HDF5Array_1.32.1         
+[27] withr_3.0.2               purrr_1.0.2              
+[29] R.oo_1.27.1               grid_4.4.1               
+[31] fansi_1.0.6               colorspace_2.1-1         
+[33] Rhdf5lib_1.26.0           scales_1.4.0             
+[35] gtools_3.9.5              MASS_7.3-61              
+[37] cli_3.6.3                 ppcor_1.1                
+[39] crayon_1.5.3              generics_0.1.3           
+[41] httr_1.4.7                tzdb_0.4.0               
+[43] rjson_0.2.23              DelayedMatrixStats_1.26.0
+[45] rhdf5_2.48.0              stringr_1.5.1            
+[47] zlibbioc_1.50.0           parallel_4.4.1           
+[49] XVector_0.44.0            restfulr_0.0.15          
+[51] vctrs_0.6.5               Matrix_1.7-0             
+[53] jsonlite_1.8.9            hms_1.1.3                
+[55] bit64_4.5.2               locfit_1.5-9.12          
+[57] limma_3.60.6              glue_1.8.0               
+[59] codetools_0.2-20          stringi_1.8.4            
+[61] BiocIO_1.14.0             UCSC.utils_1.0.0         
+[63] pillar_1.9.0              rhdf5filters_1.16.0      
+[65] GenomeInfoDbData_1.2.12   BSgenome_1.72.0          
+[67] R6_2.5.1                  sparseMatrixStats_1.16.0 
+[69] tximport_1.32.0           vroom_1.6.5              
+[71] lattice_0.22-6            readr_2.1.5              
+[73] R.methodsS3_1.8.2         Rsamtools_2.20.0         
+[75] Rcpp_1.0.13               SparseArray_1.4.8        
+[77] permute_0.9-7             pkgconfig_2.0.3          

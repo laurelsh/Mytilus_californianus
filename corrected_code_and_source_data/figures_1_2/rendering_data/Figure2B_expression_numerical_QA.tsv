@@ -1,0 +1,5 @@
+state	genes	archived_mean	checked_mean	density_method
+Low Prom, Low Body	11743	2.5084889813394490e-01	2.5084889813394484e-01	ggplot2 stat_ydensity: Gaussian, bw=nrd0, adjust=1, trim=FALSE, scale=width
+Low Prom, High Body	8038	8.7210235846795436e-01	8.7210235846795425e-01	ggplot2 stat_ydensity: Gaussian, bw=nrd0, adjust=1, trim=FALSE, scale=width
+High Prom, Low Body	82	2.3777132120560124e-01	2.3777132120560124e-01	ggplot2 stat_ydensity: Gaussian, bw=nrd0, adjust=1, trim=FALSE, scale=width
+High Prom, High Body	586	4.1804015358634833e-01	4.1804015358634833e-01	ggplot2 stat_ydensity: Gaussian, bw=nrd0, adjust=1, trim=FALSE, scale=width

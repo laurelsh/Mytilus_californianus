@@ -1,0 +1,68 @@
+{
+  "schema": "peerj_s1_phase_identity_v1",
+  "diagnostic_summary_sha256": "838ffd915af5c3d4ab031b9dc8b9665a42f0a9861b851539bb38571999af2ec9",
+  "input_MD5": {
+    "gff": "7228472f08029bdff91c78a54e37e37f",
+    "cds_fasta": "decc23c2ef3487d0dcdd8d88e111b949",
+    "genome": "d3bf308c2c4c10e4654a05208548dbd6",
+    "genome_fai": "404b21f2c60867fd1cb910e3fb592cae"
+  },
+  "targets": [
+    {
+      "transcript_id": "rna-XM_052231982.1",
+      "gene_id": "127725152",
+      "protein_id": "XP_052087942.1",
+      "sequence": "NW_026262628.1",
+      "strand": "-",
+      "CDS_signature": "NW_026262628.1:-:21091-21187,22519-22879",
+      "annotated_CDS_length": 458,
+      "full_CDS_sha256": "47be59c9ddccc6fc0c59cd171c237b7addfd4f100399f83e90c964967bd4e557",
+      "first_CDS_phase": 2,
+      "fasta_record_id": "lcl|NW_026262628.1_cds_XP_052087942.1_13154",
+      "fasta_length": 456,
+      "fasta_sha256": "efb459afd7c36a7af6e4c426099c7484a824a0b46878e32b41837e30732cf273"
+    },
+    {
+      "transcript_id": "rna-XM_052207843.1",
+      "gene_id": "127703763",
+      "protein_id": "XP_052063803.1",
+      "sequence": "NW_026262702.1",
+      "strand": "-",
+      "CDS_signature": "NW_026262702.1:-:1406300-1406441,1407904-1408024,1410782-1411048,1411694-1411829,1413033-1413271",
+      "annotated_CDS_length": 905,
+      "full_CDS_sha256": "e958393015e6839d9eef7d23605980673f14d106d308870dc2b71e380fd53f59",
+      "first_CDS_phase": 2,
+      "fasta_record_id": "lcl|NW_026262702.1_cds_XP_052063803.1_36067",
+      "fasta_length": 903,
+      "fasta_sha256": "4a80592853cc5a65ba1adf7d46cac3326572768306b89d25681607d03d39b79c"
+    },
+    {
+      "transcript_id": "rna-XM_052207877.1",
+      "gene_id": "127703800",
+      "protein_id": "XP_052063837.1",
+      "sequence": "NW_026262703.1",
+      "strand": "-",
+      "CDS_signature": "NW_026262703.1:-:1314042-1314674,1315128-1315324",
+      "annotated_CDS_length": 830,
+      "full_CDS_sha256": "9e1008fa4e5edbdfe15aeafb3b87f173ebdb112294224f52168a76ade52e4223",
+      "first_CDS_phase": 2,
+      "fasta_record_id": "lcl|NW_026262703.1_cds_XP_052063837.1_36094",
+      "fasta_length": 828,
+      "fasta_sha256": "336bd30c5ca23424f1a3d39342848c5c013c3a72a0e1cb28dbc5ed690dea6447"
+    },
+    {
+      "transcript_id": "rna-XM_052216219.1",
+      "gene_id": "127710388",
+      "protein_id": "XP_052072179.1",
+      "sequence": "NW_026262729.1",
+      "strand": "+",
+      "CDS_signature": "NW_026262729.1:+:36-228,2200-2304,5913-6122,6915-7029,9256-9945",
+      "annotated_CDS_length": 1313,
+      "full_CDS_sha256": "467102235da380b0967a9f375176108408eaff81d817ce24fcf973865ceee257",
+      "first_CDS_phase": 2,
+      "fasta_record_id": "lcl|NW_026262729.1_cds_XP_052072179.1_43391",
+      "fasta_length": 1311,
+      "fasta_sha256": "fd3a5e548cc52a6d945b43367ad3d1c91520a088e7aa8e67fd0c3d60fa57fb72"
+    }
+  ]
+}

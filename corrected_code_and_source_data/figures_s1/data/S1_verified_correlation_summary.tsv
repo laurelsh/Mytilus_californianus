@@ -1,0 +1,5 @@
+analysis	region	records	unique_genes	Spearman_rho	native_R_Spearman_rho	distinct_feature_signatures	max_records_per_gene	raw_percent_Spearman_rho
+primary_one_transcript_per_gene	CDS	21639	21639	-0.74780355176592328	-0.74780355176592339	21639	1	-0.74780350944759399
+primary_one_transcript_per_gene	Promoter	18606	18606	-0.39890734476380196	-0.39890734476380191	18606	1	-0.39890732153235464
+all_transcripts_sensitivity	CDS	42967	21705	-0.70619189183040487	-0.70619189183040498	36252	50	-0.70619187500291836
+all_transcripts_sensitivity	Promoter	35965	19223	-0.51931143157309889	-0.519311431573099	26653	50	-0.51931072572396553

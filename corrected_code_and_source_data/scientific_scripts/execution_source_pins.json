@@ -1,0 +1,90 @@
+[
+  {
+    "stage": "global_regional",
+    "path": "scientific_scripts/global_regional/peerj_compare_masks.py",
+    "SHA256": "45c2802f51e66e64a19158caeb6c9b9163f02620197268fbe3b2fd40f74b1745",
+    "execution_evidence": "Completed peerj_followup.g5znar5z script_SHA256; five scientific stages exit 0",
+    "source_archive": "peerj_mask_and_regional_recheck.zip",
+    "source_archive_SHA256": "7355c8c7f3bfe6cf20b5ab39f007ac34e8ac7ab70844662b2064765e8eaf160d"
+  },
+  {
+    "stage": "global_regional",
+    "path": "scientific_scripts/global_regional/peerj_preflight.R",
+    "SHA256": "15b61c30af8435efbf319be6f8f968c8f0c75e8da572099ad9b72fc693d526a0",
+    "execution_evidence": "Completed peerj_followup.g5znar5z script_SHA256; five scientific stages exit 0",
+    "source_archive": "peerj_mask_and_regional_recheck.zip",
+    "source_archive_SHA256": "7355c8c7f3bfe6cf20b5ab39f007ac34e8ac7ab70844662b2064765e8eaf160d"
+  },
+  {
+    "stage": "global_regional",
+    "path": "scientific_scripts/global_regional/peerj_rebuild_bsseq.R",
+    "SHA256": "11c47d88f73baf061684db40148f5f3fcf7c8f17de762aa2b90121341b2936dd",
+    "execution_evidence": "Completed peerj_followup.g5znar5z script_SHA256; five scientific stages exit 0",
+    "source_archive": "peerj_mask_and_regional_recheck.zip",
+    "source_archive_SHA256": "7355c8c7f3bfe6cf20b5ab39f007ac34e8ac7ab70844662b2064765e8eaf160d"
+  },
+  {
+    "stage": "global_regional",
+    "path": "scientific_scripts/global_regional/peerj_regional_rebuild.R",
+    "SHA256": "d0612d9e8f9468e6d944cb3a516412ba4261c6c02219045bd6d3c35ec609396c",
+    "execution_evidence": "Completed peerj_followup.g5znar5z script_SHA256; five scientific stages exit 0",
+    "source_archive": "peerj_mask_and_regional_recheck.zip",
+    "source_archive_SHA256": "7355c8c7f3bfe6cf20b5ab39f007ac34e8ac7ab70844662b2064765e8eaf160d"
+  },
+  {
+    "stage": "global_regional",
+    "path": "scientific_scripts/global_regional/peerj_run_helpers.py",
+    "SHA256": "e05f03c4045c18e306b67723bf9937abb99a54f30f950524031bf61000f5f18d",
+    "execution_evidence": "Completed peerj_followup.g5znar5z script_SHA256; five scientific stages exit 0",
+    "source_archive": "peerj_mask_and_regional_recheck.zip",
+    "source_archive_SHA256": "7355c8c7f3bfe6cf20b5ab39f007ac34e8ac7ab70844662b2064765e8eaf160d"
+  },
+  {
+    "stage": "global_regional",
+    "path": "scientific_scripts/global_regional/run_followup.py",
+    "SHA256": "f847ada7ecb479aa756f36ca6723bd6029585de75f5bced6ea8a7d66debb5df8",
+    "execution_evidence": "Completed peerj_followup.g5znar5z script_SHA256; five scientific stages exit 0",
+    "source_archive": "peerj_mask_and_regional_recheck.zip",
+    "source_archive_SHA256": "7355c8c7f3bfe6cf20b5ab39f007ac34e8ac7ab70844662b2064765e8eaf160d"
+  },
+  {
+    "stage": "final_profiles",
+    "path": "scientific_scripts/profiles/peerj_finalize_profiles.R",
+    "SHA256": "3c7036463487e7b6704342653ebdfd4b88f7deb822ad047476cc2b8d82d10875",
+    "execution_evidence": "Executed profile script hash recorded for completed peerj_finalanalyses.sn6dxmr4, retained in verified analysis provenance",
+    "source_archive": "peerj_final_analysis_rebuild.zip",
+    "source_archive_SHA256": "d3d4c884a30e61b99f19a4cd8289b12491c69be2c1bc982b820e438f7993e4a0"
+  },
+  {
+    "stage": "s1",
+    "path": "scientific_scripts/s1/peerj_s1_rebuild.R",
+    "SHA256": "13ace3bdad22e49922ba963f05d99f225cba293a7bdac22ee4ceca656a9aac4a",
+    "execution_evidence": "Completed native run package-integrity SHA256 matches exact source/config",
+    "source_archive": "peerj_s1_finish_and_dss_status.zip",
+    "source_archive_SHA256": "2dba28dee6e844dfba735ad0af385dbc176b40916cc110e94eaa5d809be4da43"
+  },
+  {
+    "stage": "s1",
+    "path": "scientific_scripts/s1/reviewed_phase_rules.json",
+    "SHA256": "12820ce14cd990b7259f6973b2ca3da1a37d244d938a25c9c7c91e67663765f4",
+    "execution_evidence": "Completed native run package-integrity SHA256 matches exact source/config",
+    "source_archive": "peerj_s1_finish_and_dss_status.zip",
+    "source_archive_SHA256": "2dba28dee6e844dfba735ad0af385dbc176b40916cc110e94eaa5d809be4da43"
+  },
+  {
+    "stage": "dss",
+    "path": "scientific_scripts/dss/peerj_dss_rebuild.R",
+    "SHA256": "300db3dd723a266812f080a48d94a24e384dfa144e9d917cd59064f167ba98c5",
+    "execution_evidence": "Completed native run package-integrity SHA256 matches exact source/config",
+    "source_archive": "peerj_dss_finish_detached.zip",
+    "source_archive_SHA256": "1e2ce048dcf0bfa83cf3003a69144c3bda94e2252e466e9c04b6be77243ff64d"
+  },
+  {
+    "stage": "dss",
+    "path": "scientific_scripts/dss/peerj_dss_environment.R",
+    "SHA256": "cb089423dfd0b4e85679b8992d34821a674371b9a38dc664cc1bb61dbadf6b9c",
+    "execution_evidence": "Completed native run package-integrity SHA256 matches exact source/config",
+    "source_archive": "peerj_dss_finish_detached.zip",
+    "source_archive_SHA256": "1e2ce048dcf0bfa83cf3003a69144c3bda94e2252e466e9c04b6be77243ff64d"
+  }
+]

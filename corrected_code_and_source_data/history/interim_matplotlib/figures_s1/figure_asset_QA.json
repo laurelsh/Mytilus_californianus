@@ -1,0 +1,34 @@
+{
+  "status": "PASS",
+  "scope": "Figure asset validation after completed independent statistics audit",
+  "pdf_render_review": "Both final PDFs were rendered with Poppler at 1700-pixel width and visually inspected. Labels, counts, rho, axes and colorbars are readable without overlap or clipped text.",
+  "notebook_check": "All notebook code cells passed Python syntax checks. The notebook was not executed; its invoked standalone plotting script was executed successfully.",
+  "assets": {
+    "Figure_S1_corrected": {
+      "pdf_text_checks": "PASS",
+      "svg_embedded_raster_image_count": 0,
+      "png_pixels": [
+        6180,
+        3060
+      ],
+      "png_dpi": [
+        599.9988,
+        599.9988
+      ],
+      "vector_point_markers": true
+    },
+    "Figure_S1_all_transcripts_sensitivity": {
+      "pdf_text_checks": "PASS",
+      "svg_embedded_raster_image_count": 0,
+      "png_pixels": [
+        6180,
+        3060
+      ],
+      "png_dpi": [
+        599.9988,
+        599.9988
+      ],
+      "vector_point_markers": true
+    }
+  }
+}

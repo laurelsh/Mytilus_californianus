@@ -1,0 +1,80 @@
+{
+  "status": "completed",
+  "purpose": "Approved correction of floating-point adjacent-class ties under intended strict monotonic trend rule; no DSS refit",
+  "native_union_SHA256": "49e4be944fab84fbcf7d1375ca5e6ca8838d558dc1e005cc4b94d974da4c56ed",
+  "reviewed_DSS_source_R_SHA256": "300db3dd723a266812f080a48d94a24e384dfa144e9d917cd59064f167ba98c5",
+  "postprocessing_script_SHA256": "94c4503dbb5786f216700d29fffcc3f89aabada51d1f72ab948c43f8a181ef85",
+  "adjacent_class_tie_tolerance": 1e-12,
+  "rule": "Increasing: Intermediate-Young>1e-12 and Old-Intermediate>1e-12 and Old-Young>=0.10; Decreasing: Young-Intermediate>1e-12 and Intermediate-Old>1e-12 and Young-Old>=0.10; otherwise Flat/Irregular. Missing class means remain Flat/Irregular.",
+  "model_and_union_unchanged": true,
+  "native_rows": 20236,
+  "final_rows": 20236,
+  "native_columns_verified_unchanged": 43,
+  "native_trend_preserved_as": "native_trend",
+  "final_plotting_class_column": "trend",
+  "changed_loci": [
+    "NW_026262626.1:16352482",
+    "NW_026262671.1:2374655",
+    "NW_026262723.1:105151240"
+  ],
+  "changed_count": 3,
+  "native_trend_counts": {
+    "Flat/Irregular": 16817,
+    "Decreasing": 1913,
+    "Increasing": 1506
+  },
+  "final_trend_counts": {
+    "Flat/Irregular": 16820,
+    "Decreasing": 1910,
+    "Increasing": 1506
+  },
+  "final_directional_loci": 3416,
+  "epsilon_nonzero_adjacent_difference_count": 5,
+  "epsilon_nonzero_adjacent_difference_values": [
+    1.1102230246251565e-16
+  ],
+  "minimum_other_positive_adjacent_difference": 9.675858732460796e-06,
+  "endpoint_difference_within_1e_minus_14_of_0_1_count": 105,
+  "such_endpoint_rows_with_strict_monotonic_order": 0,
+  "endpoint_threshold_changed": false,
+  "illustrative_rational_class_means": {
+    "NW_026262626.1:16352482": {
+      "Young": "11/12",
+      "Intermediate": "11/12",
+      "Old": "1/4"
+    },
+    "NW_026262671.1:2374655": {
+      "Young": "5/6",
+      "Intermediate": "5/6",
+      "Old": "0"
+    },
+    "NW_026262723.1:105151240": {
+      "Young": "5/6",
+      "Intermediate": "5/6",
+      "Old": "0"
+    }
+  },
+  "ratio_interpretation_limit": "Unique reduced fractions among denominators <=10,000 that round to the exported doubles; these illustrate equality of class means and do not recover original methylated or coverage read counts.",
+  "unchanged_native_reports": [
+    "DSS coefficient statistics, P and contrast BH FDR",
+    "20,236-locus union membership, row order and coordinates",
+    "Six raw beta, six sample z and three class mean and z fields",
+    "Union-wide regional counts and native selected-versus-remainder Fisher results"
+  ],
+  "changed_derived_reports": [
+    "Trend labels for three loci",
+    "Trend totals and directional total",
+    "Within-trend regional composition",
+    "Across-locus trajectory means within each final trend"
+  ],
+  "output_SHA256": {
+    "DSS_original_field_preservation.tsv": "58b38dec14c42a9d7801f63a6bf6e568e7a472c27ae588e7e7c8b4917e02c474",
+    "DSS_native_and_final_trend_counts.tsv": "b26cae9936b39d70e3cd95b95d142686aac625aca63ae1b5cca839507cd9e14a",
+    "DML_union_fdr05_final_plot_data.tsv.gz": "d93883c6e6318ae12d5da5c1f2130f938a41cbdeaa579fbb1dbce53c876e8aa8",
+    "DSS_ratio_interpretations_not_read_counts.tsv": "b2f94b3e0a656a8b791a4ae48acdbec0f5273a201b92ba17e859647794033c81",
+    "DML_age_trajectory_means_final_raw_and_z.tsv": "bcc9f0e780feceb6c9e576a095a9ca2a893e8e12836382c9cba1424a04f85355",
+    "DSS_tolerance_sensitivity.tsv": "9d22f8e21f2336b6a00e5c1e28a1691d1544710a812d314564d16757604fd207",
+    "DSS_three_locus_trend_correction_ledger.tsv": "196ba7675d58cefed903a676500b076921650623c04483db2d6741f654f0eca7",
+    "DML_region_composition_within_trend_final.tsv": "21e88d32794f7e7e0fa0e78c9918cb107711ed7ac805d4c66bcb2dfae852b38c"
+  }
+}

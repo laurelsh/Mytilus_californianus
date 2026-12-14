@@ -1,0 +1,4 @@
+region	all_retained	any_observed_sample	all_zero_six_samples	methylated_mean_beta_ge_0.5
+Gene Body	10036487	9968991	67496	1874209
+5' Regulatory Region	1181469	1174737	6732	91696
+Intergenic	12318340	12208505	109835	397668

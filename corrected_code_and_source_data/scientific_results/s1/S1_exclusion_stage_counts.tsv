@@ -1,0 +1,14 @@
+representative	eligible	included	analysis_exclusion	records	genes	region
+TRUE	TRUE	FALSE	observed_mean_zero	3783	3783	CDS
+TRUE	TRUE	TRUE		21639	21639	CDS
+FALSE	TRUE	TRUE		21328	6870	CDS
+FALSE	TRUE	FALSE	observed_mean_zero	1822	849	CDS
+TRUE	TRUE	FALSE	no_CpG_sample_observations_ge4	821	821	CDS
+FALSE	TRUE	FALSE	no_CpG_sample_observations_ge4	346	152	CDS
+TRUE	TRUE	FALSE	observed_mean_zero	6725	6725	Promoter
+FALSE	TRUE	FALSE	observed_mean_zero	5172	2207	Promoter
+TRUE	TRUE	TRUE		18606	18606	Promoter
+FALSE	TRUE	TRUE		17359	6103	Promoter
+FALSE	TRUE	FALSE	no_CpG_sample_observations_ge4	965	346	Promoter
+TRUE	TRUE	FALSE	no_CpG_sample_observations_ge4	790	790	Promoter
+TRUE	TRUE	FALSE	annotated_5prime_end_incomplete|CpG_oe_unavailable|no_CpG_sample_observations_ge4	122	122	Promoter

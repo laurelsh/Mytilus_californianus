@@ -1,0 +1,22 @@
+path	bytes	modified_UTC	MD5
+Jupyter_Mytilus/peerj_followup.g5znar5z/run_status.json	              2423	2026-12-11 07:58:59 UTC	238bcbe6252ac71738dde88fbd335c93
+Jupyter_Mytilus/peerj_followup.g5znar5z/peerj_mask_policy_grdypuzu/summary.json	            150572	2026-12-11 07:52:02 UTC	90de4e55e9913f2c80366cc3b9679219
+Jupyter_Mytilus/peerj_followup.g5znar5z/corrected_inputs/corrected_object_files.tsv	               395	2026-12-11 07:56:32 UTC	00baf1c99efaad9c510629f041fa6f48
+Jupyter_Mytilus/peerj_followup.g5znar5z/regional_analysis/reports/input_manifest.tsv	               459	2026-12-11 07:56:48 UTC	faecd3db2416ccff4f09784fd5661de7
+Jupyter_Mytilus/peerj_rebuild.z0ztqct_/peerj_transition_mask_9mzdh3af/inclusive_transition_sites.bed.gz	         166924143	2026-12-10 23:27:43 UTC	3712ea45281f15823d79f28fa7791c28
+Jupyter_Mytilus/peerj_s1_finish/reviewed_phase_rules.json	              2853	2026-12-12 09:47:24 UTC	e8f006a0b2fbc6c6647c3a30db3c7576
+Jupyter_Mytilus/peerj_followup.g5znar5z/corrected_inputs/bsseq_snp_masked_all_samples.RData	         194098536	2026-12-11 07:55:45 UTC	48d490a092bf795d2dd8ff3967e2d41f
+Jupyter_Mytilus/data/GCF_021869535.1_genomic.gff	         402395680	2026-01-23 13:16:49 UTC	7228472f08029bdff91c78a54e37e37f
+Mytilus/genome/ncbi_dataset/data/GCF_021869535.1/cds_from_genomic.fna	         126001171	2024-03-01 02:24:36 UTC	decc23c2ef3487d0dcdd8d88e111b949
+Mytilus/genome/mytilus_californianus_genome.fasta	        1672623854	2024-03-01 02:23:30 UTC	d3bf308c2c4c10e4654a05208548dbd6
+Jupyter_Mytilus/data/mytilus_californianus_genome.fasta.fai	              6733	2026-01-26 17:00:21 UTC	404b21f2c60867fd1cb910e3fb592cae
+Jupyter_Mytilus/data/cpg_methylation_filtered.tsv	            167959	2026-08-03 07:52:47 UTC	6ed2b8658e0a8d17d993d9016c0c483a
+Jupyter_Mytilus/data/promoter_cpg_methylation_filtered.tsv	             54495	2026-08-03 07:52:47 UTC	6686ae924121573d585623845d92c273
+Jupyter_Mytilus/bsseq_raw_all_samples.RData	         230242456	2025-08-22 19:47:19 UTC	8bb8b7ac534fc98687beb39ad41fab59
+Mytilus-WGS/snps-removed2/44-mc9a_1_val_1_bismark_bt2_pe._merged.cov_4x.tab.gz	         111597411	2024-10-22 17:36:33 UTC	f256397b6595fc6a26e99df57e03cde1
+Mytilus-WGS/snps-removed2/45-mc11a_1_val_1_bismark_bt2_pe._merged.cov_4x.tab.gz	          42893720	2024-10-22 17:37:58 UTC	0f8f260c5c3babad5a720e3138c64de9
+Mytilus-WGS/snps-removed2/46-mc14a_1_val_1_bismark_bt2_pe._merged.cov_4x.tab.gz	         107319133	2024-10-22 17:40:45 UTC	ddf21b3b6ffa4f8fe3c24a9b50e025cc
+Mytilus-WGS/snps-removed2/47-mc15a_1_val_1_bismark_bt2_pe._merged.cov_4x.tab.gz	         111346421	2024-10-22 17:43:20 UTC	fae4378453aeff750a99eba2bc7de9c9
+Mytilus-WGS/snps-removed2/48-mc18a_1_val_1_bismark_bt2_pe._merged.cov_4x.tab.gz	          98634208	2024-10-22 17:45:58 UTC	40444cd841b8c0691c612912c648978f
+Mytilus-WGS/snps-removed2/49-mc19a_1_val_1_bismark_bt2_pe._merged.cov_4x.tab.gz	          94771066	2024-10-22 17:48:34 UTC	6ba63daa287fe4c5ad4deb9b95c6985b
+Mytilus-WGS/snps-removed2/50-mc24a_1_val_1_bismark_bt2_pe._merged.cov_4x.tab.gz	          96206492	2024-10-22 17:51:03 UTC	d808a1c07bb0a4ed5cb4be01ca67b114

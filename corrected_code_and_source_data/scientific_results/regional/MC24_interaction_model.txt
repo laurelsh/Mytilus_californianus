@@ -1,0 +1,21 @@
+
+Call:
+lm(formula = expr_log ~ promoter * gene_body, data = df)
+
+Residuals:
+    Min      1Q  Median      3Q     Max 
+-1.3709 -0.2591 -0.1986  0.1885  4.1574 
+
+Coefficients:
+                    Estimate Std. Error t value Pr(>|t|)    
+(Intercept)         0.253518   0.005126  49.454  < 2e-16 ***
+promoter            0.004736   0.089430   0.053    0.958    
+gene_body           1.117410   0.014435  77.411  < 2e-16 ***
+promoter:gene_body -1.257630   0.162993  -7.716 1.26e-14 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 0.5609 on 20450 degrees of freedom
+Multiple R-squared:  0.2277,	Adjusted R-squared:  0.2276 
+F-statistic:  2010 on 3 and 20450 DF,  p-value: < 2.2e-16
+

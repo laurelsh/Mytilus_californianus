@@ -1,0 +1,16 @@
+List of 15
+ $ created_UTC                  : chr "2026-12-11 07:54:54 UTC"
+ $ source_object                : chr "Jupyter_Mytilus/bsseq_raw_all_samples.RData"
+ $ source_object_MD5            : chr "8bb8b7ac534fc98687beb39ad41fab59"
+ $ raw_variant_site_mask        : chr "Jupyter_Mytilus/peerj_rebuild.z0ztqct_/peerj_transition_mask_9mzdh3af/inclusive_transition_sites.bed.gz"
+ $ raw_variant_site_mask_MD5    : chr "3712ea45281f15823d79f28fa7791c28"
+ $ coordinate_conversion        : chr "one-based C = original stored position + 1"
+ $ exclusion_rule               : chr "Exclude if physical C or G overlaps supplied raw variant-site BED"
+ $ new_minimum_coverage_cutoff  : logi FALSE
+ $ sequence_names_pruned_to_mask: logi FALSE
+ $ original_samples             : chr [1:7] "M44-9-1yr" "M45-11-5yr" "M46-14-4yr" "M47-15-6yr" ...
+ $ legacy_coordinate_identity   : logi TRUE
+ $ raw_variant_records          : int 23751448
+ $ retained_loci                : int 23536296
+ $ analysis_samples             : chr [1:6] "M44-9-1yr" "M46-14-4yr" "M47-15-6yr" "M48-18-8yr" ...
+ $ excluded_specimen            : chr "M45-11-5yr"

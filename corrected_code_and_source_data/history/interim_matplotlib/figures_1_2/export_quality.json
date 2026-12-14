@@ -1,0 +1,42 @@
+[
+  {
+    "file_stem": "Figure1_corrected",
+    "PNG_pixels": [
+      4320,
+      1830
+    ],
+    "PNG_dpi": [
+      599.9988,
+      599.9988
+    ],
+    "PDF_page_size_points": [
+      518.4000244140625,
+      219.60000610351562
+    ],
+    "PDF_text_spans": 30,
+    "PDF_minimum_font_points": 7.199999809265137,
+    "PDF_maximum_font_points": 10.140000343322754,
+    "text_outside_page": [],
+    "PDF_render_review": "Poppler PNG inspected: labels, panels and complete legends fit canvas"
+  },
+  {
+    "file_stem": "Figure2_corrected",
+    "PNG_pixels": [
+      4320,
+      2100
+    ],
+    "PNG_dpi": [
+      599.9988,
+      599.9988
+    ],
+    "PDF_page_size_points": [
+      518.4000244140625,
+      252.0
+    ],
+    "PDF_text_spans": 47,
+    "PDF_minimum_font_points": 5.732999801635742,
+    "PDF_maximum_font_points": 10.140000343322754,
+    "text_outside_page": [],
+    "PDF_render_review": "Poppler PNG inspected: labels, panels and complete legends fit canvas"
+  }
+]

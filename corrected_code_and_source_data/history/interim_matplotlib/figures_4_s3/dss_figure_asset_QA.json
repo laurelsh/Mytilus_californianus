@@ -1,0 +1,84 @@
+{
+  "status": "PASS",
+  "scope": "Final figure files and display-pair validation after the completed DSS statistics/provenance audits",
+  "visual_review": "Both final PDFs were rendered with Poppler at 1900-pixel width and inspected. All panel labels, counts, captions within graphics, axes, colorbars and legends are legible, with no clipped or overlapping labels.",
+  "notebook": "Code cells passed Python syntax checks. The standalone script was executed; the notebook itself was not executed.",
+  "assets": {
+    "Figure_4_corrected": {
+      "pdf_text_checks": "PASS",
+      "png_pixels": [
+        7680,
+        5100
+      ],
+      "png_dpi": [
+        599.9988,
+        599.9988
+      ],
+      "svg_embedded_image_pixels": [
+        [
+          6,
+          6000
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          1,
+          6000
+        ],
+        [
+          84,
+          1632
+        ]
+      ],
+      "native_heatmap_pixels": [
+        6,
+        6000
+      ],
+      "heatmap_interpolation": "none",
+      "PDF_and_SVG": "Vector text, bars and lines with native-resolution heatmap and annotation images."
+    },
+    "Figure_S3_corrected": {
+      "pdf_text_checks": "PASS",
+      "png_pixels": [
+        7680,
+        4260
+      ],
+      "png_dpi": [
+        599.9988,
+        599.9988
+      ],
+      "svg_embedded_image_pixels": [
+        [
+          6,
+          6000
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          1,
+          6000
+        ],
+        [
+          85,
+          2769
+        ]
+      ],
+      "native_heatmap_pixels": [
+        6,
+        6000
+      ],
+      "heatmap_interpolation": "none",
+      "PDF_and_SVG": "Vector text, bars and lines with native-resolution heatmap and annotation images."
+    }
+  },
+  "paired_display_checks": {
+    "heatmap_identifiers_identical": true,
+    "trajectory_identifiers_identical": true,
+    "raw_and_z_draw_from_same_union": true
+  },
+  "source_final_union_sha256": "d93883c6e6318ae12d5da5c1f2130f938a41cbdeaa579fbb1dbce53c876e8aa8"
+}

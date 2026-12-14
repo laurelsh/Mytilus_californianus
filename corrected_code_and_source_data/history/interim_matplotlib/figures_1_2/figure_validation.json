@@ -1,0 +1,268 @@
+{
+  "status": "passed",
+  "checks": [
+    {
+      "check": "source checksum Figure1_MC09_summed_TPM_final.tsv",
+      "passed": true
+    },
+    {
+      "check": "source checksum Figure1_TSS_zoom_final.tsv",
+      "passed": true
+    },
+    {
+      "check": "source checksum Figure2C_MC24_MC24_states_final.tsv",
+      "passed": true
+    },
+    {
+      "check": "source checksum Figure1_summed_TPM_gene_counts.tsv",
+      "passed": true
+    },
+    {
+      "check": "source checksum Figure2_MC24_state_gene_counts.tsv",
+      "passed": true
+    },
+    {
+      "check": "source checksum final_figure_gene_group_map.tsv.gz",
+      "passed": true
+    },
+    {
+      "check": "source checksum regional_methylation_expression_states.tsv.gz",
+      "passed": true
+    },
+    {
+      "check": "Figure 1 row count",
+      "passed": true
+    },
+    {
+      "check": "Figure 1 unique group/bin keys",
+      "passed": true
+    },
+    {
+      "check": "Figure 1 groups",
+      "passed": true
+    },
+    {
+      "check": "Figure 1 bins Low",
+      "passed": true
+    },
+    {
+      "check": "Figure 1 count Low",
+      "passed": true
+    },
+    {
+      "check": "Figure 1 bins Intermediate",
+      "passed": true
+    },
+    {
+      "check": "Figure 1 count Intermediate",
+      "passed": true
+    },
+    {
+      "check": "Figure 1 bins High",
+      "passed": true
+    },
+    {
+      "check": "Figure 1 count High",
+      "passed": true
+    },
+    {
+      "check": "Figure 1 finite partition",
+      "passed": true
+    },
+    {
+      "check": "Figure 1 SEM",
+      "passed": true
+    },
+    {
+      "check": "Figure 1 finite means and intervals",
+      "passed": true
+    },
+    {
+      "check": "Figure 2C row count",
+      "passed": true
+    },
+    {
+      "check": "Figure 2C unique group/bin keys",
+      "passed": true
+    },
+    {
+      "check": "Figure 2C groups",
+      "passed": true
+    },
+    {
+      "check": "Figure 2C bins High Prom, High Body",
+      "passed": true
+    },
+    {
+      "check": "Figure 2C count High Prom, High Body",
+      "passed": true
+    },
+    {
+      "check": "Figure 2C bins High Prom, Low Body",
+      "passed": true
+    },
+    {
+      "check": "Figure 2C count High Prom, Low Body",
+      "passed": true
+    },
+    {
+      "check": "Figure 2C bins Low Prom, High Body",
+      "passed": true
+    },
+    {
+      "check": "Figure 2C count Low Prom, High Body",
+      "passed": true
+    },
+    {
+      "check": "Figure 2C bins Low Prom, Low Body",
+      "passed": true
+    },
+    {
+      "check": "Figure 2C count Low Prom, Low Body",
+      "passed": true
+    },
+    {
+      "check": "Figure 2C finite partition",
+      "passed": true
+    },
+    {
+      "check": "Figure 2C SEM",
+      "passed": true
+    },
+    {
+      "check": "Figure 2C finite means and intervals",
+      "passed": true
+    },
+    {
+      "check": "mapping unique genes",
+      "passed": true
+    },
+    {
+      "check": "native regional unique genes",
+      "passed": true
+    },
+    {
+      "check": "expression membership",
+      "passed": true
+    },
+    {
+      "check": "native state membership",
+      "passed": true
+    },
+    {
+      "check": "same native states for Figures 2 A/B/C",
+      "passed": true
+    },
+    {
+      "check": "five exact native boundary exclusions",
+      "passed": true
+    },
+    {
+      "check": "Figure 2C distinct bin centers",
+      "passed": true
+    },
+    {
+      "check": "zoom is exact subset of returned report",
+      "passed": true
+    },
+    {
+      "check": "proof scope: four upstream bins and one body bin",
+      "passed": true
+    },
+    {
+      "check": "all classified genes available to Figure 2B",
+      "passed": true
+    },
+    {
+      "check": "recomputed log matches returned native expression",
+      "passed": true
+    },
+    {
+      "check": "all TPM nonnegative",
+      "passed": true
+    },
+    {
+      "check": "42 genes above previous plotting cutoff",
+      "passed": true
+    }
+  ],
+  "jitter_seed": 20261211,
+  "export_PNG_dpi": 600,
+  "source_files": [
+    {
+      "file": "Figure1_MC09_summed_TPM_final.tsv",
+      "original_source": "tmp/final_return_sn6dxmr4/profiles/reports/Figure1_MC09_summed_TPM_final.tsv",
+      "bytes": 49502,
+      "SHA256": "ebc66d0a1f8e6b20cc1b81c000e75f1329386ee27839435efb204c546d2cf3ba"
+    },
+    {
+      "file": "Figure1_TSS_zoom_final.tsv",
+      "original_source": "tmp/final_return_sn6dxmr4/profiles/reports/Figure1_TSS_zoom_final.tsv",
+      "bytes": 2640,
+      "SHA256": "f370fcbfd48951e087d1a5a3339caa9affbbd94c747cdcdbde061f5daa59396f"
+    },
+    {
+      "file": "Figure2C_MC24_MC24_states_final.tsv",
+      "original_source": "tmp/final_return_sn6dxmr4/profiles/reports/Figure2C_MC24_MC24_states_final.tsv",
+      "bytes": 71065,
+      "SHA256": "2ac7e6a7de774c6dc086a38a4173ae3ee0cd6db80055c9b7a10614640b844e2c"
+    },
+    {
+      "file": "Figure1_summed_TPM_gene_counts.tsv",
+      "original_source": "tmp/final_return_sn6dxmr4/profiles/reports/Figure1_summed_TPM_gene_counts.tsv",
+      "bytes": 65,
+      "SHA256": "23b9523e30a70a3e05ec7984bdbd39a9042e8354496bb3eabd35e641a446e1fa"
+    },
+    {
+      "file": "Figure2_MC24_state_gene_counts.tsv",
+      "original_source": "tmp/final_return_sn6dxmr4/profiles/reports/Figure2_MC24_state_gene_counts.tsv",
+      "bytes": 129,
+      "SHA256": "c257026efc4e45547c48bb599137f129a25fb9448029e38d185d5469c214ea60"
+    },
+    {
+      "file": "final_figure_gene_group_map.tsv.gz",
+      "original_source": "tmp/final_return_sn6dxmr4/profiles/reports/final_figure_gene_group_map.tsv.gz",
+      "bytes": 267372,
+      "SHA256": "6f6eecde7cf4a1f1e322a80533fe9fec75a12cf5e3b9521163b50af22a15124c"
+    },
+    {
+      "file": "regional_methylation_expression_states.tsv.gz",
+      "original_source": "tmp/followup_g5znar5z/regional_analysis/reports/regional_methylation_expression_states.tsv.gz",
+      "bytes": 2275536,
+      "SHA256": "bfdd9392acf79a19f8a642e2bd4d8417161b4c43bba87ce4e744fe70e7bc5405"
+    }
+  ],
+  "Figure1_group_counts": {
+    "Low": 15047,
+    "Intermediate": 7221,
+    "High": 3884
+  },
+  "Figure2_state_counts": {
+    "High Prom, High Body": 586,
+    "High Prom, Low Body": 82,
+    "Low Prom, High Body": 8038,
+    "Low Prom, Low Body": 11743
+  },
+  "Figure1B_scope": "400 bp upstream and first 1% of scaled body; global bins 17 through 21",
+  "Figure1A_layout": "140 distinct bin centers, equal display width per bin",
+  "Figure2C_layout": "140 distinct bin centers, equal display width for upstream, body and downstream regions",
+  "Figure2B_genes_above_prior_axis_limit_3p5": 42,
+  "Figure2B_max_log10_TPM_plus_1": 4.732676099435903,
+  "Figure2B_KDE": "Gaussian; R bw.nrd0 bandwidth rule; full observations; grid extends 3 bandwidths beyond observed range; each violin normalized to equal maximum width",
+  "SEM_definition": "sample SD/sqrt(n_finite) within each group and distinct bin",
+  "versions": {
+    "Python": "3.12.16",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "matplotlib": "3.10.8",
+    "scipy": "1.17.0"
+  },
+  "output_SHA256": {
+    "Figure2_corrected.png": "2725d2af5227cc7247a92a41854a69d6063f2007f565da73766741f84956f6c8",
+    "Figure1_corrected.png": "6e523c9d5c5388f71b208c96b671548ee68b393b1fd60d71ab64fe054ca3cdbd",
+    "Figure1_corrected.svg": "8f13ee419809110e4aca16f9c0a401bad2d2515912081588804e841c89328e04",
+    "Figure2_corrected.svg": "5c647bd7104a4b3fb96349d6a5b33f84634b1bcfe2794fb1cf97076414c1797f",
+    "Figure2_corrected.pdf": "777d3f9a725749a63a8f19d42fa60c65d0e6e8bc1d9fd5bc014640a858d26249",
+    "Figure1_corrected.pdf": "17ebc0407532f49561e6d0541918c63c706c0fb64f6331d872c0e357742714b5"
+  }
+}

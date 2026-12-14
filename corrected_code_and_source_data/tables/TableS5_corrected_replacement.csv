@@ -1,0 +1,9 @@
+row_type,specimen_id,sample_label,mean_genome_wide_mCG_CG_percent,display_percent_4_decimals,covered_CpGs,sum_per_CpG_fraction,included_in_global_seven_specimen_mean,included_in_six_specimen_DSS_input,source
+specimen,MC09,M44-9-1yr,10.5013876579558,10.5014,18087635,1899452.66950609,TRUE,TRUE,peerj_followup.g5znar5z/corrected_inputs/global_methylation_by_sample.tsv
+specimen,MC11,M45-11-5yr,11.710276960933,11.7103,15482842,1813083.67962365,TRUE,FALSE,peerj_followup.g5znar5z/corrected_inputs/global_methylation_by_sample.tsv
+specimen,MC14,M46-14-4yr,10.7368628220498,10.7369,17960248,1928367.19025995,TRUE,TRUE,peerj_followup.g5znar5z/corrected_inputs/global_methylation_by_sample.tsv
+specimen,MC15,M47-15-6yr,9.38153642581406,9.3815,18155527,1703267.37880351,TRUE,TRUE,peerj_followup.g5znar5z/corrected_inputs/global_methylation_by_sample.tsv
+specimen,MC18,M48-18-8yr,8.54215092792614,8.5422,17912963,1530152.33512357,TRUE,TRUE,peerj_followup.g5znar5z/corrected_inputs/global_methylation_by_sample.tsv
+specimen,MC19,M49-19-8yr,8.29760637077048,8.2976,17601205,1460478.70741237,TRUE,TRUE,peerj_followup.g5znar5z/corrected_inputs/global_methylation_by_sample.tsv
+specimen,MC24,M50-24-1yr,8.28336069230908,8.2834,17475489,1447557.7866148,TRUE,TRUE,peerj_followup.g5znar5z/corrected_inputs/global_methylation_by_sample.tsv
+arithmetic_mean_of_seven_specimen_means,Overall mean,,9.63616883682262,9.6362,,,,,peerj_followup.g5znar5z/corrected_inputs/global_methylation_summary.tsv

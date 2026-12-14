@@ -1,0 +1,7 @@
+metric	value
+transcript_rows	40358
+direct_mapped_fraction_after_join	0
+XP_unmapped_rows	0
+direct_unmapped_rows	40358
+proteins_mapping_to_multiple_genes	0
+notebook06_uses_XP_fallback	1
